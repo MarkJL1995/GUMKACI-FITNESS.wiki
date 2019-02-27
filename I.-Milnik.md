@@ -95,3 +95,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 * Požiadavky na funkčnosť softvéru v prehliadači:
   * HTML 5
   * Java SE 11 alebo vyššie
+## 1.4 Use case
+## 1.4.1 Use case model
+![sin2_usecase_1milnik](https://user-images.githubusercontent.com/36454856/53508372-e82af180-3ab9-11e9-9630-ae25420f55a7.jpg)
+

@@ -36,12 +36,12 @@ Produkt je určený pre prostredie správy dát fitness centra Gumkáči, a to p
 
 ### 1.2.2 Funkcie produktu
 
-Produkt bude určený na spravovanie databázy členov AČ, poskytovateľov odbornej starostlivosti a dostupných služieb. Ďalej bude obsahovať dáta o evidencii jednotlivých poskytnutých služieb konkrétnym poskytovateľom pre konkrétneho pacienta a produkt bude slúžiť aj na vytváranie reportov pre jednotlivých poskytovateľov starostlivosti, pacientov, ako aj pre manažérske účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
+Produkt bude určený na spravovanie databázy členov centra, poskytovateľov a dostupných služieb. Ďalej bude obsahovať dáta o evidencii jednotlivých poskytnutých služieb konkrétnym poskytovateľom pre konkrétneho člena a produkt bude slúžiť aj na vytváranie reportov pre jednotlivých poskytovateľov, členov, ako aj pre manažérske účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
 
-Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch AČ a poskytovateľoch môže meniť iba operátor. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme zobraziť report kedykoľvek vrámci týždňa.
+Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch centra a poskytovateľoch môže meniť iba operátor. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme zobraziť report kedykoľvek vrámci týždňa.
 
 ### 1.2.3 Charakteristika používateľov produktu
-Produkt bude určený primárne pre poskytovateľov a manažérov, čiže pre osoby schopné pracovať s informačnými a databázovými systémami, a pre operátora, ktorý  spravuje informačný systém AČ.
+Produkt bude určený primárne pre poskytovateľov a manažérov, čiže pre osoby schopné pracovať s informačnými a databázovými systémami, a pre operátora, ktorý  spravuje informačný systém.
 Každý používateľ softvéru dostane na základe svojho postavenia prihlasovacie meno a heslo priradené k jeho používateľskému kontu. Každé používateľské konto bude zaradené do príslušnej používateľskej role, na základe ktorej bude mať sprístupnené určité funkcie softvéru.
 
 ## 1.3 Špecifické požiadavky

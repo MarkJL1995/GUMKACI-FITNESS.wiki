@@ -231,3 +231,20 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | Hlavný scenár:  | 1.	Prihlásený poskytovateľ si z ponuky vyberie možnosť „Zobraziť zoznam úkonov“| 
 |  | 2.	Systém zobrazí všetky aktuálne ponúkané služby| 
 | Výstupné podmienky:  | Výpis zoznamu úkonov | 
+
+| Use Case:| Vložiť záznam o poskytnutej službe |
+| --- | --- | 
+| Stručný opis:  | Poskytovateľ vloží do systému záznam o poskytnutej službe| 
+| Aktéri:  | Poskytovateľ| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Poskytovateľ prihlásený do systému | 
+| Hlavný scenár:  | 1.	Poskytovateľ si z ponuky vyberie možnosť „Vložiť záznam o poskytnutej službe“| 
+|  |2.	Systém zobrazí formulár na vyplnenie údajov o novej poskytnutej službe | 
+|  |3.	Poskytovateľ vyplní údaje o poskytnutej službe a potvrdí odoslanie formulára |
+|  |4.	Systém vloží nový záznam do databázy|
+| Výstupné podmienky:  | Vložený záznam o poskytnutej službe|
+| Alternatívne scenáre: | V bode 3:|
+|  | A)	Ak poskytovateľ nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 2|
+|  | B)	ak číslo člena neobsahuje 9 číslic, systém vypíše „Číslo člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
+|  | C)	ak kód služby neobsahuje 6 číslic, systém vypíše „Kód služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
+|  | D)	ak poskytovateľ vloží chybný dátum, systém zobrazí upozornenie „Zadajte platný dátum v nasledujúcom formáte: dd.mm.rrrr“ a vráti ho do bodu 2|

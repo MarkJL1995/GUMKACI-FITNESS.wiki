@@ -221,3 +221,13 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.| 
 | | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4b.| 
 | | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4b.| 
+
+| Use Case:| Zobraziť zoznam úkonov |
+| --- | --- | 
+| Stručný opis:  | Systém zobrazí poskytovateľovi zoznam všetkých ponúkaných služieb| 
+| Aktéri:  | Poskytovateľ| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Poskytovateľ prihlásený do systému | 
+| Hlavný scenár:  | 1.	Prihlásený poskytovateľ si z ponuky vyberie možnosť „Zobraziť zoznam úkonov“| 
+|  | 2.	Systém zobrazí všetky aktuálne ponúkané služby| 
+| Výstupné podmienky:  | Výpis zoznamu úkonov | 

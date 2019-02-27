@@ -94,7 +94,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ## 1.4.1 Use case model
 ![sin2_usecase_1milnik](https://user-images.githubusercontent.com/36454856/53508372-e82af180-3ab9-11e9-9630-ae25420f55a7.jpg)
 
-
 ## 1.4.2 Use Case scenáre
 | Use Case:| Administrácia člena |
 | --- | --- | 
@@ -110,7 +109,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | |     d) Operátor vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí operátorovi ponuku všetkých neaktívnych členov a ich čísel a operátor si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
 | | 4.	a) Systém zobrazí operátorovi formulár pre pridanie člena s možnosťou výberu typu a dĺžky členstva|
 | | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybraného člena|
-| | c) Systém zobrazí operátorovi celý výpis s podrobnosťami o členovi|
+| | c) Systém zobrazí operátorovi výpis podrobností vybraného člena|
 | | d) Systém zobrazí údaje o členovi a možnosť výberu zmeny typu, dĺžky a platnosti členstva |
 | | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
 | | b) Operátor upraví potrebné údaje o vybranom členovi a potvrdí odoslanie formulára |
@@ -156,12 +155,11 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | |     c) Operátor vyberie možnosť „Zobraziť poskytovateľa“, systém následne zobrazí operátorovi ponuku všetkých poskytovateľov a ich čísel a operátor si z ponuky vyberie poskytovateľa, ktorého chce zobraziť |
 | | 4.	a) Systém zobrazí operátorovi formulár pre pridanie poskytovateľa|
 | | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybraného poskytovateľa|
-| | c) Systém zobrazí operátorovi celý výpis s podrobnosťami o poskytovateľov|
+| | c) Systém zobrazí operátorovi výpis podrobnosti vybraného poskytovateľa|
 | | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
 | | b) Operátor upraví potrebné údaje o vybranom poskytovateľovi a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých poskytovateľov|
 | | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých poskytovateľov|
-|  | d) Systém uloží zmeny do databázy AČ a zobrazí výpis všetkých členov |
 |Výstupné podmienky: | Zaevidované:|
 | | a)	Rozšírenie databázy poskytovateľov o nový záznam|
 | | b)	Aktualizácia poskytovateľa v databáze|
@@ -185,3 +183,41 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 || G)	Ak PSČ poskytovateľa je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4b.|
 || H)	Ak PSČ poskytovateľa obsahuje iné znaky ako čísla, systém mu vypíše „PSČ poskytovateľa nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.|
 || I)	Ak mesto poskytovateľa je dlhšie ako 25 znakov, systém mu vypíše „Mesto poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
+
+| Use Case:| Administrácia služieb |
+| --- | --- | 
+| Stručný opis:  | Pridanie/úprava/zobrazenie služieb v databáze| 
+| Aktéri:  | Operátor | 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor | 
+| Hlavný scenár: | 1. Operátor si vyberie z ponuky možnosť  „Administrácia služby“ |
+| | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Pridať službu“, „Upraviť službu“ a „Zobraziť službu“|
+| | 3.	a) Operátor vyberie možnosť „Pridať službu“|
+| |     b) Operátor vyberie možnosť „Upraviť službu“, systém následne zobrazí operátorovi ponuku všetkých služieb a ich kódov a operátor si z ponuky vyberie službu, ktorú chce upraviť|
+| |     c) Operátor vyberie možnosť „Zobraziť službu“, systém následne zobrazí operátorovi ponuku všetkých služieb a ich kódov a operátor si z ponuky vyberie službu, ktorú chce zobraziť |
+| | 4.	a) Systém zobrazí operátorovi formulár pre pridanie služby|
+| | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybranej služby|
+| | c) Systém zobrazí operátorovi výpis podrobnosti vybranej služby|
+| | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
+| | b) Operátor upraví potrebné údaje o vybranej službe a potvrdí odoslanie formulára |
+| | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých služieb|
+| | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých služieb|
+|Výstupné podmienky:  | Zaevidované:| 
+| |a)	Rozšírenie databázy služieb o nový záznam | 
+| | b)	Aktualizácia služby v databáze| 
+|Alternatívne scenáre:| V bode 5a:| 
+| | A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4a.| 
+| | B)	Ak operátor zadá kód služby iný ako 6-miestne číslo, systém mu vypíše „Kód služby nezodpovedá stanovenej dĺžke! Vložte 6 číslic.“ a vráti ho do bodu 4a.| 
+| |C)	Ak kód služby obsahuje iné znaky ako čísla, systém mu vypíše „Kód služby nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4a.| 
+| | D)	Ak názov služby je dlhší ako 25 znakov, systém mu vypíše „Názov služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.| 
+| | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4a.| 
+| | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4a.| 
+| | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4a.| 
+|Alternatívne scenáre:| V bode 5b:| 
+| | A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4b.| 
+| | B)	Ak operátor zadá kód služby iný ako 6-miestne číslo, systém mu vypíše „Kód služby nezodpovedá stanovenej dĺžke! Vložte 6 číslic.“ a vráti ho do bodu 4b.| 
+| |C)	Ak kód služby obsahuje iné znaky ako čísla, systém mu vypíše „Kód služby nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.| 
+| | D)	Ak názov služby je dlhší ako 25 znakov, systém mu vypíše „Názov služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.| 
+| | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.| 
+| | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4b.| 
+| | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4b.| 

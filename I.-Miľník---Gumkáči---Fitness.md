@@ -32,7 +32,7 @@ Produkt bude primárne slúžiť poskytovateľom, recepčným, ktorí pracujú s
 
 ### 1.2.1 Prostredie nasadenia produktu, perspektíva
 
-Produkt je určený pre prostredie správy dát organizácie Anonymných Čokoholikov, a to pre operátorov systému, poskytovateľov zdravotnej starostlivosti a manažérov, avšak po drobných úpravách môže slúžiť aj v iných organizáciách, najmä lekárskych ambulanciách či ako manažérsky softvér. Produkt bude prispôsobiteľný potrebám a požiadavkám zákazníka.
+Produkt je určený pre prostredie správy dát fitness centra Gumkáči, a to pre operátorov systému (recepčný), poskytovateľov, avšak po drobných úpravách môže slúžiť aj v iných centrách. Produkt bude prispôsobiteľný potrebám a požiadavkám zákazníka.
 
 ### 1.2.2 Funkcie produktu
 

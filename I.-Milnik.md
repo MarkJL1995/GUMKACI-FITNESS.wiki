@@ -248,3 +248,16 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |  | B)	ak číslo člena neobsahuje 9 číslic, systém vypíše „Číslo člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
 |  | C)	ak kód služby neobsahuje 6 číslic, systém vypíše „Kód služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
 |  | D)	ak poskytovateľ vloží chybný dátum, systém zobrazí upozornenie „Zadajte platný dátum v nasledujúcom formáte: dd.mm.rrrr“ a vráti ho do bodu 2|
+
+| Use Case:| Vytvoriť reporty |
+| --- | --- | 
+| Stručný opis:  | Vytvorenie týždenných reportov| 
+| Aktéri:  | Čas| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Nastal prednastavený čas vytvárania reportov| 
+| Hlavný scenár:  | 1.	Systém vygeneruje v sobotu v noci o 00:00 nasledovné reporty za uplynulý pracovný týždeň| 
+| | 1.1	REPORT ČLENA| 
+| | 1.2	REPORT POSKYTOVATEĽA| 
+| | 1.3	SUMÁRNY REPORT (pre manažéra)| 
+|Výstupné podmienky:  |Vytvorené reporty sú dostupné podľa používateľských práv.| 
+

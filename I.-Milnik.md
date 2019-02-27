@@ -261,3 +261,51 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 1.3	SUMÁRNY REPORT (pre manažéra)| 
 |Výstupné podmienky:  |Vytvorené reporty sú dostupné podľa používateľských práv.| 
 
+| Use Case:| Uložiť ETP dáta |
+| --- | --- | 
+| Stručný opis:  | Uloženie platieb| 
+| Aktéri:  |Manažér|
+| Vedľajší aktéri: | - |
+| Vstupné podmienky: |Sumárny report je vygenerovaný| 
+| Hlavný scenár:  | 1. Manažér si zobrazí sumárny report a zvolí možnosť „Uložiť ETP dáta“| 
+| | 2.	Systém zapíše meno, číslo poskytovateľa a sumu peňazí, ktorá má byť poskytovateľovi prevedená, do externého súboru|
+|Výstupné podmienky:  | ETP platby sú uložené do externého súboru| 
+
+| Use Case:| Zobraziť súhrnný report |
+| --- | --- | 
+| Stručný opis:  | Zobrazenie sumárneho reportu| 
+| Aktéri:  | Manažér| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Sumárny report je vygenerovaný| 
+| |Manažér je prihlásený v systéme| 
+| Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť sumárny report“| 
+| | 2.	Systém mu zobrazí sumárny report za posledný ukončený týždeň| 
+|Výstupné podmienky:  |Sumárny report zobrazený manažérovi| 
+
+| Use Case:| Zobraziť report poskytovateľa |
+| --- | --- | 
+| Stručný opis:  | Zobrazenie reportu vybraného poskytovateľa| 
+| Aktéri:  | Poskytovateľ| 
+| Vedľajší aktéri: | Manažér | 
+| Vstupné podmienky: |Vygenerované reporty za uplynulý týždeň| 
+| |Poskytovateľ alebo manažér prihlásený v systéme| 
+| Hlavný scenár:  | 1. Po prihlásení do systému si poskytovateľ/manažér zvolí „Vyžiadať report poskytovateľa“ | 
+| | 2.	Systém zobrazí poskytovateľovi/manažérovi požadovaný report poskytovateľa| 
+|Výstupné podmienky:  |Vyžiadaný report je zobrazený poskytovateľovi/manažérovi| 
+|Alternatívne scenáre:| po bode 1:| 
+| | A)	Systém pri manažérovi zobrazí ponuku všetkých poskytovateľov a ich čísel.| 
+| | B)	Manažér si z ponuky vyberie poskytovateľa, ktorého report si chce zobraziť a scenár sa presunie do bodu 2.| 
+
+| Use Case:| Zobraziť report člena|
+| --- | --- | 
+| Stručný opis:  | Zobrazenie reportu vybraného člena| 
+| Aktéri:  | Manažér| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Vygenerované reporty za uplynulý týždeň| 
+| |Manažér prihlásený v systéme| 
+| Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať report člena“ | 
+| | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich čísel.| 
+| | 3.	Manažér si z ponuky vyberie člena, ktorého report si chce zobraziť|
+| | 4.	Systém zobrazí manažérovi požadovaný report člena| 
+|Výstupné podmienky:  |Vyžiadaný report je zobrazený členovi resp. manažérovi| 
+

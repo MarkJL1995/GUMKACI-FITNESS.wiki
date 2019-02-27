@@ -19,11 +19,6 @@ Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, 
 
 Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
 
-
-
-
-
-
 ### 1.1.1 Zámer
 
 Účelom produktu je správa informačného systému fitness centra Gumkáči. Táto organizácia má svojich členov, ktorí pravidelne navštevujú fitness centrum. Každý člen platí za členstvo poplatok.
@@ -31,7 +26,7 @@ Fitness centrum poskytuje možnosť mesačného členstva v hodnote 20 € alebo
 
 ### 1.1.2 Oblasť nasadenia
 
-Produkt bude primárne slúžiť poskytovateľom, recepčným, ktorí pracujú s dátami o členoch fitness centra a poskytovateľoch, a manažérom. Potrebné je zabezpečiť, aby IS bol pre používateľov ľahko ovládateľný. Produkt bude slúžiť na správu dát vo fitness centre Gumkáši, ktorá zahŕňa dáta o zákazníkoch, poskytovateľoch, a o poskytovaných a vykonaných službách a poplatkoch za ne. Ďalej bude produkt schopný vytvárať reporty dôležité pre manažérov, ale aj samotných poskytovateľov. Pri menších úpravách by bolo možné softvér použiť aj v ďalších fitness centrách.
+Produkt bude primárne slúžiť poskytovateľom, recepčným, ktorí pracujú s dátami o členoch fitness centra a poskytovateľoch, a manažérom. Potrebné je zabezpečiť, aby IS bol pre používateľov ľahko ovládateľný. Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, ktorá zahŕňa dáta o zákazníkoch, poskytovateľoch, a o poskytovaných a vykonaných službách a poplatkoch za ne. Ďalej bude produkt schopný vytvárať reporty dôležité pre manažérov, ale aj samotných poskytovateľov. Pri menších úpravách by bolo možné softvér použiť aj v ďalších fitness centrách.
 
 ## 1.2 Všeobecný prehľad
 
@@ -59,7 +54,7 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
   * Zobraziť člena
   * Pridať člena
   * Upraviť člena
-  * Aktualizovať členstvo AČ
+  * Aktualizovať členstvo
 * b) Administrácia poskytovateľa
   * Zobraziť poskytovateľa
   * Pridať poskytovateľa

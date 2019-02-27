@@ -22,7 +22,7 @@ Dokument opisuje základnú špecifikáciu informačného systému určeného pr
 
 ### 1.1.1 Zámer
 
-Účelom produktu je správa inf. systému fitness centra Gumkáči. Táto organizácia má svojich členov – bodybuilderov, ktorí pravidelne navštevujú centrum. Každý člen platí za členstvo mesačný poplatok a vďaka členstvu môže prísť kedykoľvek do centra a zarezervovať si rôznych špecialistov (fyzioterapeut, výživový poradca - poskytovateľov), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, poskytovaných úkonov, členov fitness centra. Okrem toho bude schopný vytvárať pre manažéra fitness centra rozličné reporty. Všetko bude v prehľadnom, jednoducho ovládateľnom používateľskom rozhraní vo forme webovej aplikácie.
+Účelom produktu je správa inf. systému fitness centra Gumkáči. Táto organizácia má svojich členov – bodybuilderov, ktorí pravidelne navštevujú centrum. Každý člen platí za členstvo mesačný poplatok a vďaka členstvu môže prísť kedykoľvek do centra a zarezervovať si rôznych špecialistov (tréner, fyzioterapeut, výživový poradca - poskytovateľov), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, poskytovaných úkonov, členov fitness centra. Okrem toho bude schopný vytvárať pre manažéra fitness centra rozličné reporty. Všetko bude v prehľadnom, jednoducho ovládateľnom používateľskom rozhraní vo forme webovej aplikácie.
 
 ### 1.1.2 Oblasť nasadenia
 

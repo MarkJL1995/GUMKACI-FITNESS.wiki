@@ -8,10 +8,10 @@ Náš tím je zložený zo štyroch členov, kde každý jednotlivý člen má v
 
 | Meno a priezvisko | Pozícia | Úlohy | Podiel na 1. miľníku| Podiel na 2. miľníku|  Podiel na 3. miľníku|   
 | --- | --- | --- | --- | --- | --- |
-| Bc. Marek Jalč | Teamleader | Prideľuje úlohy členom tímu, konzultuje a pomáha pri návrhu riešení pridelených úloh. Podieľa sa na tvorbe samotného softvéru a konzultuje návrhy tvorby diagramov a modelov. | 25 %| | |
-| Bc. Jozef Kilik | Člen | Podieľa sa na tvorbe samotného softvéru, implementuje navrhnuté riešenia, vylaďuje chyby v systéme. | 25 %| |  |
-| Bc. Michal Illés | Člen | Konzultuje a podieľa sa na tvorbe jednotlivých diagramov a grafických modelov. Konzultuje požiadavky a návrhy funkcií IS s programátormi a podieľa sa na administrácií projektu. | 25 %| | |
-| Bc. Petra Baxová | Člen | Je tvorcom grafických modelov, pomáha pri návrhu funkcií a podieľa sa na administrácií projektu. | 25 %| |  |
+| Bc. Marek Jalč | Teamleader | Prideľuje úlohy členom tímu, konzultuje a pomáha pri návrhu riešení pridelených úloh. Podieľa sa na tvorbe samotného softvéru a konzultuje návrhy tvorby diagramov a modelov. | 25 %| - | - |
+| Bc. Jozef Kilik | Člen | Podieľa sa na tvorbe samotného softvéru, implementuje navrhnuté riešenia, vylaďuje chyby v systéme. | 25 %| - | - |
+| Bc. Michal Illés | Člen | Konzultuje a podieľa sa na tvorbe jednotlivých diagramov a grafických modelov. Konzultuje požiadavky a návrhy funkcií IS s programátormi a podieľa sa na administrácií projektu. | 25 %| - | - |
+| Bc. Petra Baxová | Člen | Je tvorcom grafických modelov, pomáha pri návrhu funkcií a podieľa sa na administrácií projektu. | 25 %| - | - |
 
 Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, kde bol zriadený skupinový chat, prostredníctvom ktorého sa posielajú správy alebo prijímajú hovory. Tím sa pravidelne stretáva a prostredníctvom brainstormingu sa tvoria nové nápady a riešia problémy.
 

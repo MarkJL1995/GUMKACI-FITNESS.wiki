@@ -162,7 +162,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 4.	a) Systém zobrazí operátorovi formulár pre pridanie poskytovateľa|
 | | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybraného poskytovateľa|
 | | c) Systém zobrazí operátorovi celý výpis s podrobnosťami o poskytovateľov|
-
 | | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
 | | b) Operátor upraví potrebné údaje o vybranom poskytovateľovi a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých poskytovateľov|

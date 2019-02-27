@@ -49,11 +49,12 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
 ### 1.3.1 Funkčné požiadavky
 
 ### A)	Používateľom je operátor
-* Operátor je jediná osoba, ktorá má právomoci na prácu s údajmi o členoch AČ, o poskytovateľoch a o službách. Systém mu po prihlásení zobrazuje na obrazovke tlačidlá s názvami Administrácia člena, Administrácia poskytovateľa a Administrácia služby, ktoré po kliknutí umožňujú nasledujúce možnosti:
+* Operátor je jediná osoba, ktorá má právomoci na prácu s údajmi o členoch centra, o poskytovateľoch a o službách. Systém mu po prihlásení zobrazuje ponuku Administrácie člena, poskytovateľa a služby, ktoré po výbere umožňujú nasledujúce možnosti:
 * a) Administrácia člena
   * Zobraziť člena
   * Pridať člena
   * Upraviť člena
+  * Aktualizovať členstvo AČ
 * b) Administrácia poskytovateľa
   * Zobraziť poskytovateľa
   * Pridať poskytovateľa
@@ -62,14 +63,14 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
   * Zobraziť službu
   * Pridať službu
   * Upraviť službu
-* Operátor po kliknutí na konkrétne tlačidlo vykoná požadovanú akciu, ktorá sa do IS uloží.
-* Používateľ musí mať pri vkladaní alebo úprave vyplnené všetky atribúty a v správnom formáte, inak ho systém upozorní, aby vyplnil všetky povinné údaje.
+* Operátor po kliknutí na konkrétne možnosť vykoná požadovanú akciu, ktorá sa do IS uloží.
+* Používateľ musí mať pri vkladaní alebo úprave vyplniť všetky atribúty v správnom formáte, inak ho systém upozorní, aby vyplnil všetky povinné údaje.
 
 ### B) Používateľom je poskytovateľ
 
-* Osoba prihlásená ako poskytovateľ zdravotnej starostlivosti bude mať právomoc vkladať do systému záznamy o poskytnutých službách. Vkladať záznam o posk.službe je možné len validovaným členom AČ, ktorých mu automaticky ponúka systém na výber.
-* Do systému pri vkladaní poskytnutej služby bude načítaný jeho kód(číslo prihláseného poskytovateľa).
-* Poskytovateľ vyberie číslo člena AČ z ponuky a rovnako vyberie kód služby.
+* Osoba prihlásená ako poskytovateľ bude mať právomoc vkladať do systému záznamy o poskytnutých službách. Vkladať záznam o posk. službe je možné len platným členom centra, ktorých mu automaticky ponúka systém na výber.
+* Do systému pri vkladaní poskytnutej služby bude načítaný jeho kód (číslo prihláseného poskytovateľa).
+* Poskytovateľ vyberie číslo člena centra z ponuky a rovnako vyberie kód služby.
 * Pre údaje o službách si môže v systéme zobraziť zoznam úkonov.
 * Poskytovateľ si môže kedykoľvek v priebehu týždňa zobraziť svoj report všetkých poskytnutých služieb za predchádzajúci týždeň (od minulého pondelka 00:00 do minulého piatku 23:59) spolu s počtom konzultácií a so sumou, ktorá mu má byť vyplatená.
 
@@ -77,13 +78,7 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
 * Osoba prihlásená ako manažér si v systéme môže kedykoľvek v najbližšom pracovnom týždni zobraziť sumárny report. Manažér tento systémom vygenerovaný report dostáva po uplynutí týždňa (v sobotu o 00:00). Tento report obsahuje zoznam s každým poskytovateľom, ktorému má byť za týždeň zaplatené, celkový počet poskytnutých konzultácií jednotlivými poskytovateľmi a celkovú sumu poplatkov, ktoré treba každému z nich za uplynulý týždeň zaplatiť.
 * Okrem sumárneho reportu si môže prihlásený manažér kedykoľvek v priebehu týždňa zobraziť nasledujúce reporty:
   * report pre ľubovoľného vybraného poskytovateľa
-  * report pre ľubovoľného vybraného člena AČ
-
-### D)	Používateľom je ACME
-* Osoba prihlásená ako ACME môže v systéme aktualizovať členstvo AČ.
-
-### E)	Používateľom je člen
-* Osoba prihlásená ako člen si môže v systéme kedykoľvek v priebehu týždňa zobraziť svoj report všetkých služieb, ktoré mu boli poskytnuté za predchádzajúci týždeň (od minulého pondelka 00:00 do minulého piatku 23:59).
+  * report pre ľubovoľného vybraného člena centra
 
 ### 1.3.2 Nefunkčné požiadavky
 

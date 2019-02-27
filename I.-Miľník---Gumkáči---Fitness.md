@@ -26,7 +26,7 @@ Dokument opisuje základnú špecifikáciu informačného systému určeného pr
 
 ### 1.1.2 Oblasť nasadenia
 
-Produkt bude primárne slúžiť poskytovateľom zdravotnej starostlivosti, operátorom, ktorí pracujú s dátami o členoch AČ a poskytovateľoch, a manažérom. Potrebné je zabezpečiť, aby IS bol pre používateľov ľahko ovládateľný, keďže niektorí používatelia systému môžu mať problémy pri práci s dátami v zložitejších systémoch. Produkt bude slúžiť na správu dát v organizácií Anonymní Čokoholici, ktorá zahŕňa dáta o pacientoch, poskytovateľoch zdravotnej starostlivosti, a o poskytovaných a vykonaných službách a poplatkoch za ne. Ďalej bude produkt schopný vytvárať reporty dôležité pre manažérov, ale aj samotných poskytovateľov. Elektronická správa dát ušetrí priestor, ktorý by zabrala neskladná a nepraktická papierová kartotéka, ako aj čas pri telefonickom prihlasovaní. Pri menších úpravách by bolo možné softvér použiť aj v ďalších špecializovaných lekárskych ambulanciach zameraných na vykonávanie určitej skupiny zákrokov.
+Produkt bude primárne slúžiť poskytovateľom, recepčným, ktorí pracujú s dátami o členoch fitness centra a poskytovateľoch, a manažérom. Potrebné je zabezpečiť, aby IS bol pre používateľov ľahko ovládateľný. Produkt bude slúžiť na správu dát vo fitness centre Gumkáši, ktorá zahŕňa dáta o zákazníkoch, poskytovateľoch, a o poskytovaných a vykonaných službách a poplatkoch za ne. Ďalej bude produkt schopný vytvárať reporty dôležité pre manažérov, ale aj samotných poskytovateľov. Pri menších úpravách by bolo možné softvér použiť aj v ďalších fitness centrách.
 
 ## 1.2 Všeobecný prehľad
 

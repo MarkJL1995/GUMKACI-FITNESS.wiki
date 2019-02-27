@@ -99,3 +99,17 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ## 1.4.1 Use case model
 ![sin2_usecase_1milnik](https://user-images.githubusercontent.com/36454856/53508372-e82af180-3ab9-11e9-9630-ae25420f55a7.jpg)
 
+## 1.4.2 Use Case scenáre
+| Use Case:| Administrácia člena |
+| --- | --- | 
+| Stručný opis:  | Vytvorenie/úprava/zobrazenie/aktualizovanie členstva člena v databáze | 
+| Aktéri:  | Operátor | 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor | 
+| Hlavný scenár: | 1. Operátor si vyberie možnosť „Administrácia člena“ |
+| | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Zobraziť člena“, „Pridať člena“,  „Upraviť člena“ a „Aktualizovať členstvo“  |
+| | 3.	a) Operátor vyberie možnosť „Pridať člena“|
+| |     b) Operátor vyberie možnosť „Upraviť člena“, systém následne zobrazí operátorovi ponuku všetkých členov a ich čísel, a operátor si z ponuky vyberie člena, ktorého chce upraviť|
+| |     c) Operátor vyberie možnosť „Zobraziť člena“|
+| |     c) Operátor vyberie možnosť  „Aktualizovať členstvo“  |
+

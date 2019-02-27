@@ -18,7 +18,7 @@ Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, 
 # 1 Špecifikácia programového systému
 ## 1.1 Úvod k špecifikácií funkcií IS
 
-Dokument opisuje základnú špecifikáciu informačného systému určeného pre  fiktívnu organizáciu Anonymní Čokoholici. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
+Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči - nech proťák je tvoj Gumidžúš**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
 
 ### 1.1.1 Zámer
 

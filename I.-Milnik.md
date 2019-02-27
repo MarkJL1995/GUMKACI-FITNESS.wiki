@@ -1,6 +1,5 @@
 # IS pre organizáciu Gumkáči - Fitness
-![gumkaci](https://user-images.githubusercontent.com/36454856/46700298-c1f4da00-cc1c-11e8-9e2d-bb1538f9f619.jpg)
-
+![gumkaci logo](https://user-images.githubusercontent.com/36454856/53506780-f9263380-3ab6-11e9-9308-3e4f4185c02a.jpg)
 
 ## Organizačná štruktúra tímu
 

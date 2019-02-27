@@ -126,7 +126,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | a)	rozšírenie databázy členov o nový záznam|
 | | b)	aktualizácia člena v databáze|
 | | d)	Aktualizované členstvo v databáze členov|
-|Alternatívne scenáre: | V bode 5a a 5b:|
+|Alternatívne scenáre: | V bode 5a:|
 || A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4a.|
 || B)	Ak operátor zadá číslo člena iné ako 9-miestne číslo, systém mu vypíše „Číslo člena nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4a.|
 || C)	Ak číslo člena obsahuje iné znaky ako čísla, systém mu vypíše „Číslo člena nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4a.|
@@ -136,4 +136,14 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 || G)	Ak PSČ člena je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4a.|
 || H)	Ak PSČ člena obsahuje iné znaky ako čísla, systém mu vypíše „PSČ člena nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4a.|
 || I)	Ak mesto člena je dlhšie ako 25 znakov, systém mu vypíše „Mesto člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
+| | V bode 5b:|
+|| A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4b.|
+|| B)	Ak operátor zadá číslo člena iné ako 9-miestne číslo, systém mu vypíše „Číslo člena nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4b.|
+|| C)	Ak číslo člena obsahuje iné znaky ako čísla, systém mu vypíše „Číslo člena nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4b.|
+|| D)	Ak meno člena je dlhšie ako 25 znakov, systém mu vypíše „Meno člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
+|| E)	Ak meno člena obsahuje iné znaky ako písmená, systém mu vypíše „Meno člena nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.|
+|| F)	Ak ulica člena je dlhšia ako 25 znakov, systém mu vypíše „Ulica člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
+|| G)	Ak PSČ člena je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4b.|
+|| H)	Ak PSČ člena obsahuje iné znaky ako čísla, systém mu vypíše „PSČ člena nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.|
+|| I)	Ak mesto člena je dlhšie ako 25 znakov, systém mu vypíše „Mesto člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
 

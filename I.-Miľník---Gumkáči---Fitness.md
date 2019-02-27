@@ -9,7 +9,7 @@ Náš tím je zložený zo štyroch členov, kde každý jednotlivý člen má v
 | Meno a priezvisko | Pozícia |  Podiel na 1. miľníku| Podiel na 2. miľníku|  Podiel na 3. miľníku|   
 | --- | --- | --- | --- | --- |
 | Bc. Marek Jalč | Teamleader | 25 %| - | - |
-| Bc. Michal Illés | Podpredseda | 25 %| - | - |
+| Bc. Michal Illés | Člen | 25 %| - | - |
 | Bc. Jozef Kilik | Člen | 25 %| - | - |
 | Bc. Petra Baxová | Člen | 25 %| - | - |
 

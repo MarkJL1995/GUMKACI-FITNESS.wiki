@@ -307,5 +307,5 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich čísel.| 
 | | 3.	Manažér si z ponuky vyberie člena, ktorého report si chce zobraziť|
 | | 4.	Systém zobrazí manažérovi požadovaný report člena| 
-|Výstupné podmienky:  |Vyžiadaný report je zobrazený členovi resp. manažérovi| 
+|Výstupné podmienky:  |Vyžiadaný report je zobrazený manažérovi| 
 

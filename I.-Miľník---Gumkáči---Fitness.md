@@ -18,11 +18,11 @@ Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, 
 # 1 Špecifikácia programového systému
 ## 1.1 Úvod k špecifikácií funkcií IS
 
-Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči - nech proťák je tvoj Gumidžúš**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
+Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
 
 ### 1.1.1 Zámer
 
-Účelom produktu je správa inf. systému organizácie Anonymní čokoholici. Táto organizácia má svojich členov – pacientov, ktorí trpia závislosťou na čokoláde. Každý člen AČ platí za členstvo mesačný poplatok a vďaka členstvu môže navštevovať rôznych zdravotníkov (poskytovateľov), ktorí mu pomáhajú s jeho závislosťou. Používateľom tak bude produkt slúžiť na evidenciu zdravotných pracovníkov, poskytovaných úkonov, členov AČ. Okrem toho bude schopný vytvárať pre manažérov organizácie AČ rozličné reporty. Všetko bude v prehľadnom, jednoducho ovládateľnom používateľskom rozhraní vo forme webovej aplikácie.
+Účelom produktu je správa inf. systému fitness centra Gumkáči. Táto organizácia má svojich členov – bodybuilderov, ktorí pravidelne navštevujú centrum. Každý člen platí za členstvo mesačný poplatok a vďaka členstvu môže prísť kedykoľvek do centra a zarezervovať si rôznych špecialistov (fyzioterapeut, výživový poradca - poskytovateľov), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, poskytovaných úkonov, členov fitness centra. Okrem toho bude schopný vytvárať pre manažéra fitness centra rozličné reporty. Všetko bude v prehľadnom, jednoducho ovládateľnom používateľskom rozhraní vo forme webovej aplikácie.
 
 ### 1.1.2 Oblasť nasadenia
 

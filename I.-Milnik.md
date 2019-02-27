@@ -116,7 +116,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | |d) Operátor vyberie typ, dĺžku a platnosť členstva a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých členov|
 | | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých členov|
-|  | d) Systém uloží zmeny do databázy AČ a zobrazí výpis všetkých členov |
+|  | d) Systém uloží zmeny do databázy členov a zobrazí výpis všetkých členov |
 |Výstupné podmienky: | Zaevidované:|
 | | a)	rozšírenie databázy členov o nový záznam|
 | | b)	aktualizácia člena v databáze|

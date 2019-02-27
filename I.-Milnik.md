@@ -111,5 +111,5 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 3.	a) Operátor vyberie možnosť „Pridať člena“|
 | |     b) Operátor vyberie možnosť „Upraviť člena“, systém následne zobrazí operátorovi ponuku všetkých členov a ich čísel, a operátor si z ponuky vyberie člena, ktorého chce upraviť|
 | |     c) Operátor vyberie možnosť „Zobraziť člena“|
-| |     c) Operátor vyberie možnosť  „Aktualizovať členstvo“  |
+| |     d) Operátor vyberie možnosť  „Aktualizovať členstvo“  |
 

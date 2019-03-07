@@ -21,10 +21,10 @@ Dokument opisuje základnú špecifikáciu informačného systému určeného pr
 
 ### 1.1.1 Zámer
 
-Účelom produktu je správa informačného systému fitness centra Gumkáči. Táto organizácia má svojich zákazníkov - členov, ktorí pravidelne navštevujú fitness centrum. Každý člen na to, aby mohol využívať služby odborníkov(poskytovateľov), platí za členstvo mesačný poplatok v hodnote 30 €. Počas platného členstva môže člen prísť kedykoľvek do centra a využívať služby rôznych špecialistov - poskytovateľov (tréner, fyzioterapeut, výživový poradca, masér), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, služieb, členov fitness centra a poskytovaných služieb poskytovateľmi. Okrem toho bude systém schopný vytvárať pre manažéra fitness centra rozličné reporty.
+Účelom produktu je správa informačného systému fitness centra Gumkáči. Táto organizácia má svojich zákazníkov - členov, ktorí pravidelne navštevujú fitness centrum. Každý člen na to, aby mohol využívať služby odborníkov(poskytovateľov), platí za členstvo mesačný poplatok v hodnote 30 €. Počas platného členstva môže člen prísť kedykoľvek do centra a využívať služby rôznych špecialistov - poskytovateľov (tréner, fyzioterapeut, výživový poradca, masér), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, služieb, členov fitness centra a poskytovaných služieb poskytovateľmi. Okrem toho bude systém schopný vytvárať pre manažéra fitness centra rozličné výkazy.
 
 ### 1.1.2 Oblasť nasadenia
-Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, primárne pre poskytovateľov, ktorí do systému môžu vkladať poskytnuté služby, ktoré členom poskytli. Ďalej so systémom pracujú operátori (recepční), a manažér, ktorí majú oprávnenia pracovať s údajmi o členoch, poskytovateľoch a službách. Ďalej bude produkt schopný vytvárať týždenné prehľady, dôležité pre manažérov na prípravu platieb poskytovateľom. Prehľady sú určené k nahliadnutiu aj pre samotných poskytovateľov, ktorí si tak môžu prezrieť prehľad poskytnutých služieb za dané obdobie. Je potrebné zabezpečiť, aby IS bol pre používateľov zrozumiteľný a ľahko ovládateľný. 
+Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, primárne pre poskytovateľov, ktorí do systému môžu vkladať poskytnuté služby, ktoré členom poskytli. Ďalej so systémom pracujú operátori (recepční), a manažér, ktorí majú oprávnenia pracovať s údajmi o členoch, poskytovateľoch a službách. Ďalej bude produkt schopný vytvárať týždenné výkazy, dôležité pre manažérov na prípravu platieb poskytovateľom. Výkazy sú určené k nahliadnutiu aj pre samotných poskytovateľov, ktorí si tak môžu prezrieť výkaz poskytnutých služieb za dané obdobie. Je potrebné zabezpečiť, aby IS bol pre používateľov zrozumiteľný a ľahko ovládateľný. 
 
 ## 1.2 Všeobecný prehľad
 
@@ -34,12 +34,12 @@ Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, a to pre ope
 
 ### 1.2.2 Funkcie produktu
 
-Produkt bude určený na spravovanie databázy členov centra, poskytovateľov a dostupných služieb. Ďalej bude obsahovať evidenciu poskytnutých služieb konkrétnymi poskytovateľmi pre konkrétnych členov a produkt bude slúžiť aj na vytváranie prehľadov pre jednotlivých poskytovateľov, a pre manažérov pre platobné účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
+Produkt bude určený na spravovanie databázy členov centra, poskytovateľov a dostupných služieb. Ďalej bude obsahovať evidenciu poskytnutých služieb konkrétnymi poskytovateľmi pre konkrétnych členov a produkt bude slúžiť aj na vytváranie výkazov pre jednotlivých poskytovateľov, a pre manažérov pre platobné účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
 
-Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch centra, poskytovateľoch a službách môže meniť iba operátor, resp. manažér. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme ešte aj zobrazovať týždenné prehľady.
+Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch centra, poskytovateľoch a službách môže meniť iba operátor, resp. manažér. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme ešte aj zobrazovať týždenné výkazy.
 
 ### 1.2.3 Charakteristika používateľov produktu
-Produkt bude určený primárne pre poskytovateľov na vkladanie poskytnutých služieb, pre operátora a manažéra na správu údajov v informačnom systéme, pričom manažér bude mať prístup ku týždenným prehľadom.
+Produkt bude určený primárne pre poskytovateľov na vkladanie poskytnutých služieb, pre operátora a manažéra na správu údajov v informačnom systéme, pričom manažér bude mať prístup ku týždenným výkazom.
 Každý používateľ softvéru dostane na základe svojho postavenia prihlasovacie meno a heslo priradené k jeho používateľskému kontu. Každé používateľské konto bude zaradené do príslušnej používateľskej role, na základe ktorej bude mať sprístupnené určité funkcie softvéru.
 
 ## 1.3 Špecifické požiadavky
@@ -68,13 +68,13 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
 * Osoba prihlásená ako poskytovateľ bude mať právomoc vkladať do systému záznamy o poskytnutých službách. Poskytovať službu je možné len členom centra s platným členstvom, ktorých mu automaticky ponúka systém na výber.
 * Do systému pri vkladaní poskytnutej služby bude načítaný jeho kód (ID prihláseného poskytovateľa).
 * Poskytovateľ vyberie ID člena centra z ponuky a rovnako vyberie ID služby.
-* Poskytovateľ si môže kedykoľvek v priebehu týždňa zobraziť svoj report všetkých poskytnutých služieb za predchádzajúci týždeň (od minulého pondelka 00:00 do minulého piatku 23:59) spolu s počtom konzultácií a so sumou, ktorá mu má byť vyplatená.
+* Poskytovateľ si môže kedykoľvek v priebehu týždňa zobraziť svoj výkaz všetkých poskytnutých služieb za predchádzajúci týždeň (od minulého pondelka 00:00 do nedele 23:59) spolu s počtom konzultácií a so sumou, ktorá mu má byť vyplatená.
 
 ### C) Používateľom je manažér
-* Osoba prihlásená ako manažér si v systéme môže kedykoľvek v najbližšom pracovnom týždni zobraziť sumárny report. Manažér tento systémom vygenerovaný report dostáva po uplynutí týždňa (v sobotu o 00:00). Tento report obsahuje zoznam s každým poskytovateľom, ktorému má byť za týždeň zaplatené, celkový počet poskytnutých konzultácií jednotlivými poskytovateľmi a celkovú sumu poplatkov, ktoré treba každému z nich za uplynulý týždeň zaplatiť.
-* Okrem sumárneho reportu si môže prihlásený manažér kedykoľvek v priebehu týždňa zobraziť nasledujúce reporty:
-  * report pre ľubovoľného vybraného poskytovateľa
-  * report pre ľubovoľného vybraného člena centra
+* Osoba prihlásená ako manažér má rovnaké právomoci na prácu s údajmi ako operátor. Okrem týchto právomocí si manažér v systéme môže kedykoľvek v najbližšom pracovnom týždni zobraziť sumárny týždenný výkaz. Manažér tento systémom vygenerovaný výkaz dostáva po uplynutí týždňa (v pondelok o 00:00). Tento výkaz obsahuje zoznam s každým poskytovateľom, ktorému má byť za týždeň zaplatené, celkový počet poskytnutých konzultácií jednotlivými poskytovateľmi a celkovú sumu poplatkov, ktoré treba každému z nich za uplynulý týždeň zaplatiť.
+* Okrem sumárneho výkazu si môže prihlásený manažér kedykoľvek v priebehu týždňa zobraziť nasledujúce výkazy:
+  * výkaz pre ľubovoľného vybraného poskytovateľa
+  * výkaz pre ľubovoľného vybraného člena
 
 ### 1.3.2 Nefunkčné požiadavky
 
@@ -246,63 +246,53 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |  | C)	ak kód služby neobsahuje 6 číslic, systém vypíše „Kód služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
 |  | D)	ak poskytovateľ vloží chybný dátum, systém zobrazí upozornenie „Zadajte platný dátum v nasledujúcom formáte: dd.mm.rrrr“ a vráti ho do bodu 2|
 
-| Use Case:| Vytvoriť reporty |
+| Use Case:| Vytvoriť výkazy |
 | --- | --- | 
-| Stručný opis:  | Vytvorenie týždenných reportov| 
+| Stručný opis:  | Vytvorenie týždenných výkazov| 
 | Aktéri:  | Čas| 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Nastal prednastavený čas vytvárania reportov| 
-| Hlavný scenár:  | 1.	Systém vygeneruje v sobotu v noci o 00:00 nasledovné reporty za uplynulý pracovný týždeň| 
-| | 1.1	REPORT ČLENA| 
-| | 1.2	REPORT POSKYTOVATEĽA| 
-| | 1.3	SUMÁRNY REPORT (pre manažéra)| 
-|Výstupné podmienky:  |Vytvorené reporty sú dostupné podľa používateľských práv.| 
+| Vstupné podmienky: |Nastal prednastavený čas vytvárania výkazov| 
+| Hlavný scenár:  | 1.	Systém vygeneruje v pondelok v noci o 00:00 nasledovné výkazy za uplynulý pracovný týždeň| 
+| | 1.1	VÝKAZ ČLENA| 
+| | 1.2	VÝKAZ POSKYTOVATEĽA| 
+| | 1.3	SUMÁRNY VÝKAZ (pre manažéra)| 
+|Výstupné podmienky:  |Vytvorené výkazy sú dostupné podľa používateľských práv.| 
 
-| Use Case:| Uložiť ETP dáta |
+| Use Case:| Zobraziť súhrnný výkaz |
 | --- | --- | 
-| Stručný opis:  | Uloženie platieb| 
-| Aktéri:  |Manažér|
-| Vedľajší aktéri: | - |
-| Vstupné podmienky: |Sumárny report je vygenerovaný| 
-| Hlavný scenár:  | 1. Manažér si zobrazí sumárny report a zvolí možnosť „Uložiť ETP dáta“| 
-| | 2.	Systém zapíše meno, číslo poskytovateľa a sumu peňazí, ktorá má byť poskytovateľovi prevedená, do externého súboru|
-|Výstupné podmienky:  | ETP platby sú uložené do externého súboru| 
-
-| Use Case:| Zobraziť súhrnný report |
-| --- | --- | 
-| Stručný opis:  | Zobrazenie sumárneho reportu| 
+| Stručný opis:  | Zobrazenie sumárneho výkazu | 
 | Aktéri:  | Manažér| 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Sumárny report je vygenerovaný| 
+| Vstupné podmienky: |Sumárny výkaz je vygenerovaný| 
 | |Manažér je prihlásený v systéme| 
-| Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť sumárny report“| 
-| | 2.	Systém mu zobrazí sumárny report za posledný ukončený týždeň| 
-|Výstupné podmienky:  |Sumárny report zobrazený manažérovi| 
+| Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť sumárny výkaz “| 
+| | 2.	Systém mu zobrazí sumárny výkaz za posledný ukončený týždeň| 
+|Výstupné podmienky:  |Sumárny výkaz zobrazený manažérovi| 
 
-| Use Case:| Zobraziť report poskytovateľa |
+| Use Case:| Zobraziť výkaz poskytovateľa |
 | --- | --- | 
-| Stručný opis:  | Zobrazenie reportu vybraného poskytovateľa| 
+| Stručný opis:  | Zobrazenie výkazu vybraného poskytovateľa| 
 | Aktéri:  | Poskytovateľ| 
 | Vedľajší aktéri: | Manažér | 
-| Vstupné podmienky: |Vygenerované reporty za uplynulý týždeň| 
+| Vstupné podmienky: |Vygenerované výkazyza uplynulý týždeň| 
 | |Poskytovateľ alebo manažér prihlásený v systéme| 
-| Hlavný scenár:  | 1. Po prihlásení do systému si poskytovateľ/manažér zvolí „Vyžiadať report poskytovateľa“ | 
-| | 2.	Systém zobrazí poskytovateľovi/manažérovi požadovaný report poskytovateľa| 
-|Výstupné podmienky:  |Vyžiadaný report je zobrazený poskytovateľovi/manažérovi| 
+| Hlavný scenár:  | 1. Po prihlásení do systému si poskytovateľ/manažér zvolí „Vyžiadať výkaz poskytovateľa“ | 
+| | 2.	Systém zobrazí poskytovateľovi/manažérovi požadovaný výkaz poskytovateľa| 
+|Výstupné podmienky:  |Vyžiadaný výkaz je zobrazený poskytovateľovi/manažérovi| 
 |Alternatívne scenáre:| po bode 1:| 
 | | A)	Systém pri manažérovi zobrazí ponuku všetkých poskytovateľov a ich čísel.| 
-| | B)	Manažér si z ponuky vyberie poskytovateľa, ktorého report si chce zobraziť a scenár sa presunie do bodu 2.| 
+| | B)	Manažér si z ponuky vyberie poskytovateľa, ktorého výkaz si chce zobraziť a scenár sa presunie do bodu 2.| 
 
-| Use Case:| Zobraziť report člena|
+| Use Case:| Zobraziť výkaz člena|
 | --- | --- | 
-| Stručný opis:  | Zobrazenie reportu vybraného člena| 
+| Stručný opis:  | Zobrazenie výkazu vybraného člena| 
 | Aktéri:  | Manažér| 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Vygenerované reporty za uplynulý týždeň| 
+| Vstupné podmienky: |Vygenerované výkazy za uplynulý týždeň| 
 | |Manažér prihlásený v systéme| 
-| Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať report člena“ | 
+| Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať výkaz člena“ | 
 | | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich čísel.| 
-| | 3.	Manažér si z ponuky vyberie člena, ktorého report si chce zobraziť|
-| | 4.	Systém zobrazí manažérovi požadovaný report člena| 
-|Výstupné podmienky:  |Vyžiadaný report je zobrazený manažérovi| 
+| | 3.	Manažér si z ponuky vyberie člena, ktorého výkaz si chce zobraziť|
+| | 4.	Systém zobrazí manažérovi požadovaný výkaz člena| 
+|Výstupné podmienky:  |Vyžiadaný výkaz je zobrazený manažérovi| 
 

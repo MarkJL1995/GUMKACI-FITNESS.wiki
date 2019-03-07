@@ -21,27 +21,25 @@ Dokument opisuje základnú špecifikáciu informačného systému určeného pr
 
 ### 1.1.1 Zámer
 
-Účelom produktu je správa informačného systému fitness centra Gumkáči. Táto organizácia má svojich členov, ktorí pravidelne navštevujú fitness centrum. Každý člen platí za členstvo poplatok.
-Fitness centrum poskytuje možnosť mesačného členstva v hodnote 20 € alebo PREMIUM členstva v hodnote 60 €, vďaka ktorému si môže člen prísť kedykoľvek do centra a zarezervovať si rôznych špecialistov - poskytovateľov (tréner, fyzioterapeut, výživový poradca), ktorí mu pomáhajú s jeho plánom cvičenia. Rezervácia poskytovateľov je zahrnutá v členstve PREMIUM, člen s bežným členstvom si za rezerváciu pripláca samostatne. Centrum taktiež ponúka štvrťročné, polročné a ročné predplatenie oboch členstiev. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, poskytovaných úkonov, členov fitness centra. Okrem toho bude schopný vytvárať pre manažéra fitness centra rozličné reporty. Všetko bude v prehľadnom, jednoducho ovládateľnom používateľskom rozhraní vo forme webovej aplikácie.
+Účelom produktu je správa informačného systému fitness centra Gumkáči. Táto organizácia má svojich zákazníkov - členov, ktorí pravidelne navštevujú fitness centrum. Každý člen na to, aby mohol využívať služby odborníkov(poskytovateľov), platí za členstvo mesačný poplatok v hodnote 30 €. Počas platného členstva môže člen prísť kedykoľvek do centra a využívať služby rôznych špecialistov - poskytovateľov (tréner, fyzioterapeut, výživový poradca, masér), ktorí mu pomáhajú s jeho plánom cvičenia. Používateľom tak bude produkt slúžiť na evidenciu poskytovateľov, služieb, členov fitness centra a poskytovaných služieb poskytovateľmi. Okrem toho bude systém schopný vytvárať pre manažéra fitness centra rozličné reporty.
 
 ### 1.1.2 Oblasť nasadenia
-
-Produkt bude primárne slúžiť poskytovateľom, recepčným, ktorí pracujú s dátami o členoch fitness centra a poskytovateľoch, a manažérom. Potrebné je zabezpečiť, aby IS bol pre používateľov ľahko ovládateľný. Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, ktorá zahŕňa dáta o zákazníkoch, poskytovateľoch, a o poskytovaných a vykonaných službách a poplatkoch za ne. Ďalej bude produkt schopný vytvárať reporty dôležité pre manažérov, ale aj samotných poskytovateľov. Pri menších úpravách by bolo možné softvér použiť aj v ďalších fitness centrách.
+Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, primárne pre poskytovateľov, ktorí do systému môžu vkladať poskytnuté služby, ktoré členom poskytli. Ďalej so systémom pracujú operátori (recepční), a manažér, ktorí majú oprávnenia pracovať s údajmi o členoch, poskytovateľoch a službách. Ďalej bude produkt schopný vytvárať týždenné prehľady, dôležité pre manažérov na prípravu platieb poskytovateľom. Prehľady sú určené k nahliadnutiu aj pre samotných poskytovateľov, ktorí si tak môžu prezrieť prehľad poskytnutých služieb za dané obdobie. Je potrebné zabezpečiť, aby IS bol pre používateľov zrozumiteľný a ľahko ovládateľný. 
 
 ## 1.2 Všeobecný prehľad
 
 ### 1.2.1 Prostredie nasadenia produktu, perspektíva
 
-Produkt je určený pre prostredie správy dát fitness centra Gumkáči, a to pre operátorov systému (recepčný), poskytovateľov, avšak po drobných úpravách môže slúžiť aj v iných centrách. Produkt bude prispôsobiteľný potrebám a požiadavkám zákazníka.
+Produkt bude slúžiť na správu dát vo fitness centre Gumkáči, a to pre operátorov systému (recepčný), poskytovateľov, a manažéra, avšak po drobných úpravách môže slúžiť aj v iných centrách. Produkt bude prispôsobiteľný potrebám a požiadavkám zákazníka.
 
 ### 1.2.2 Funkcie produktu
 
-Produkt bude určený na spravovanie databázy členov centra, poskytovateľov a dostupných služieb. Ďalej bude obsahovať dáta o evidencii jednotlivých poskytnutých služieb konkrétnym poskytovateľom pre konkrétneho člena a produkt bude slúžiť aj na vytváranie reportov pre jednotlivých poskytovateľov, členov, ako aj pre manažérske účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
+Produkt bude určený na spravovanie databázy členov centra, poskytovateľov a dostupných služieb. Ďalej bude obsahovať evidenciu poskytnutých služieb konkrétnymi poskytovateľmi pre konkrétnych členov a produkt bude slúžiť aj na vytváranie prehľadov pre jednotlivých poskytovateľov, a pre manažérov pre platobné účely. Mal by mať prehľadné, jednoducho ovládateľné grafické rozhranie (GUI), ktoré musí podporovať vyhľadávanie v databázach. 
 
-Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch centra a poskytovateľoch môže meniť iba operátor. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme zobraziť report kedykoľvek vrámci týždňa.
+Softvér obmedzuje prístup k citlivým informáciám jednotlivých skupín. Údaje o členoch centra, poskytovateľoch a službách môže meniť iba operátor, resp. manažér. Údaje o poskytnutej službe môže vkladať len poskytovateľ. Manažér môže v systéme ešte aj zobrazovať týždenné prehľady.
 
 ### 1.2.3 Charakteristika používateľov produktu
-Produkt bude určený primárne pre poskytovateľov a manažérov, čiže pre osoby schopné pracovať s informačnými a databázovými systémami, a pre operátora, ktorý  spravuje informačný systém.
+Produkt bude určený primárne pre poskytovateľov na vkladanie poskytnutých služieb, pre operátora a manažéra na správu údajov v informačnom systéme, pričom manažér bude mať prístup ku týždenným prehľadom.
 Každý používateľ softvéru dostane na základe svojho postavenia prihlasovacie meno a heslo priradené k jeho používateľskému kontu. Každé používateľské konto bude zaradené do príslušnej používateľskej role, na základe ktorej bude mať sprístupnené určité funkcie softvéru.
 
 ## 1.3 Špecifické požiadavky
@@ -49,7 +47,7 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
 ### 1.3.1 Funkčné požiadavky
 
 ### A)	Používateľom je operátor
-* Operátor je jediná osoba, ktorá má právomoci na prácu s údajmi o členoch centra, o poskytovateľoch a o službách. Systém mu po prihlásení zobrazuje ponuku Administrácie člena, poskytovateľa a služby, ktoré po výbere umožňujú nasledujúce možnosti:
+* Operátor je osoba, ktorá má právomoci na prácu s údajmi o členoch centra, o poskytovateľoch a o službách. Systém mu po prihlásení zobrazuje ponuku Administrácie člena, poskytovateľa a služby, ktoré po výbere umožňujú nasledujúce možnosti:
 * a) Administrácia člena
   * Zobraziť člena
   * Pridať člena
@@ -64,13 +62,12 @@ Každý používateľ softvéru dostane na základe svojho postavenia prihlasova
   * Pridať službu
   * Upraviť službu
 * Operátor po kliknutí na konkrétne možnosť vykoná požadovanú akciu, ktorá sa do IS uloží.
-* Používateľ musí mať pri vkladaní alebo úprave vyplniť všetky atribúty v správnom formáte, inak ho systém upozorní, aby vyplnil všetky povinné údaje.
+* Používateľ musí pri vkladaní alebo úprave vyplniť všetky atribúty v správnom formáte, inak ho systém upozorní, aby vyplnil všetky povinné údaje.
 
 ### B) Používateľom je poskytovateľ
-* Osoba prihlásená ako poskytovateľ bude mať právomoc vkladať do systému záznamy o poskytnutých službách. Vkladať záznam o poskytnutej službe je možné len platným členom centra, ktorých mu automaticky ponúka systém na výber.
-* Do systému pri vkladaní poskytnutej služby bude načítaný jeho kód (číslo prihláseného poskytovateľa).
-* Poskytovateľ vyberie číslo člena centra z ponuky a rovnako vyberie kód služby.
-* Pre údaje o službách si môže v systéme zobraziť zoznam úkonov.
+* Osoba prihlásená ako poskytovateľ bude mať právomoc vkladať do systému záznamy o poskytnutých službách. Poskytovať službu je možné len členom centra s platným členstvom, ktorých mu automaticky ponúka systém na výber.
+* Do systému pri vkladaní poskytnutej služby bude načítaný jeho kód (ID prihláseného poskytovateľa).
+* Poskytovateľ vyberie ID člena centra z ponuky a rovnako vyberie ID služby.
 * Poskytovateľ si môže kedykoľvek v priebehu týždňa zobraziť svoj report všetkých poskytnutých služieb za predchádzajúci týždeň (od minulého pondelka 00:00 do minulého piatku 23:59) spolu s počtom konzultácií a so sumou, ktorá mu má byť vyplatená.
 
 ### C) Používateľom je manažér

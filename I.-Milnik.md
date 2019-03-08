@@ -89,7 +89,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
   * Java SE 11 alebo vyššie
 ## 1.4 Use case
 ## 1.4.1 Use case model
-![usecase_3milnik_final v12345678](https://user-images.githubusercontent.com/36454856/53975766-eab6c800-4105-11e9-98ee-d429ed3b7520.jpg)
+![usecase_3milnik_final v12345678](https://user-images.githubusercontent.com/36454856/53999913-a21eff00-4145-11e9-87d0-fb3ef9141a42.jpg)
 
 ## 1.4.2 Use Case scenáre
 | Use Case:| Administrácia člena |

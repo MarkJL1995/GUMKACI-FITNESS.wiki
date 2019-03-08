@@ -96,7 +96,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie/aktualizovanie členstva členov v databáze | 
 | Aktéri:  | Operátor, Manažér | 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia člena“ |
 | | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať člena“, „Upraviť člena“,  „Zobraziť člena“ a „Aktualizovať členstvo“  |
@@ -127,7 +126,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie/aktualizovanie poskytovateľstva poskytovateľov v databáze | 
 | Aktéri:  | Operátor, Manažér | 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia poskytovateľa“ |
 | | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“ a „Zobraziť poskytovateľa“  |
@@ -153,7 +151,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie služieb v databáze| 
 | Aktéri:  | Operátor, Manažér | 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť  „Administrácia služby“ |
 | | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať službu“, „Upraviť službu“ a „Zobraziť službu“|
@@ -179,7 +176,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Poskytovateľ vloží do systému záznam o poskytnutej službe| 
 | Aktéri:  | Poskytovateľ| 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: |Poskytovateľ prihlásený do systému | 
 | Hlavný scenár:  | 1.	Poskytovateľ si z ponuky vyberie možnosť „Vložiť záznam o poskytnutej službe“| 
 |  |2.	Systém zobrazí formulár na vyplnenie údajov o novej poskytnutej službe | 
@@ -193,7 +189,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Vytvorenie týždenných výkazov| 
 | Aktéri:  | Čas| 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: |Nastal prednastavený čas vytvárania výkazov| 
 | Hlavný scenár:  | 1.	Systém vygeneruje v pondelok v noci o 00:00 nasledovné výkazy za uplynulý pracovný týždeň:| 
 | | 1.1	TÝŽDENNÝ VÝKAZ ČLENA | 
@@ -205,7 +200,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Zobrazenie týždenného výkazu platieb | 
 | Aktéri:  | Manažér| 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: | Týždenný výkaz platieb je vygenerovaný| 
 | |Manažér je prihlásený v systéme| 
 | Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť týždenný výkaz platieb“| 
@@ -216,7 +210,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Zobrazenie týždenného výkazu vybraného poskytovateľa| 
 | Aktéri:  | Manažér, Poskytovateľ| 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: |Vygenerované týždenné výkazy za uplynulý týždeň| 
 | |Poskytovateľ alebo manažér prihlásený v systéme| 
 | Hlavný scenár:  | 1. Po prihlásení do systému si manažér/poskytovateľ zvolí „Vyžiadať týždenný výkaz poskytovateľa“ | 
@@ -230,7 +223,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | --- | --- | 
 | Stručný opis:  | Zobrazenie týždenného výkazu vybraného člena| 
 | Aktéri:  | Manažér| 
-| Vedľajší aktéri: | - | 
 | Vstupné podmienky: |Vygenerované týždenné výkazy za uplynulý týždeň| 
 | |Manažér prihlásený v systéme| 
 | Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať týždenný výkaz člena“ | 

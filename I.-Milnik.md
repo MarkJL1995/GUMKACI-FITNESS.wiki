@@ -97,7 +97,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | Stručný opis:  | Pridanie/úprava/zobrazenie/aktualizovanie členstva členov v databáze | 
 | Aktéri:  | Operátor, Manažér | 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor alebo Manažér | 
+| Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia člena“ |
 | | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať člena“, „Upraviť člena“,  „Zobraziť člena“ a „Aktualizovať členstvo“  |
 | | 3.	a) Užívateľ vyberie možnosť „Pridať člena“|
@@ -107,7 +107,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie člena s možnosťou výberu typu a dĺžky členstva|
 | | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného člena|
 | | c) Systém zobrazí užívateľovi výpis podrobností vybraného člena|
-| | d) Systém zobrazí údaje o členovi a možnosť výberu zmeny typu, dĺžky a platnosti členstva |
+| | d) Systém zobrazí údaje o členovi a možnosť platnosti členstva |
 | | 5.  a) Užívateľ vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
 | | b) Užívateľ upraví potrebné údaje o vybranom členovi a potvrdí odoslanie formulára |
 | |d) Užívateľ zmení členstvo na platné a potvrdí odoslanie formulára |
@@ -119,30 +119,31 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | b)	aktualizácia člena v databáze|
 | | d)	Aktualizované členstvo v databáze členov|
 |Alternatívne scenáre: |V bode 5:|
-| V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
 
-| Use Case:| Administrácia poskytovateľov |
+| Use Case:| Administrácia poskytovateľa |
 | --- | --- | 
-| Stručný opis:  | Pridanie/úprava/zobrazenie poskytovateľov v databáze | 
+| Stručný opis:  | Pridanie/úprava/zobrazenie/aktualizovanie poskytovateľstva poskytovateľov v databáze | 
 | Aktéri:  | Operátor, Manažér | 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor alebo Manažér | 
-| Hlavný scenár: | 1. Operátor si vyberie z ponuky možnosť  „Administrácia poskytovateľa“ |
-| | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“ a „Zobraziť poskytovateľa“|
-| | 3.	a) Operátor vyberie možnosť „Pridať poskytovateľa“|
-| |     b) Operátor vyberie možnosť „Upraviť poskytovateľa“, systém následne zobrazí operátorovi ponuku všetkých poskytovateľov a ich čísel a operátor si z ponuky vyberie poskytovateľa, ktorého chce upraviť|
-| |     c) Operátor vyberie možnosť „Zobraziť poskytovateľa“, systém následne zobrazí operátorovi ponuku všetkých poskytovateľov a ich čísel a operátor si z ponuky vyberie poskytovateľa, ktorého chce zobraziť |
-| | 4.	a) Systém zobrazí operátorovi formulár pre pridanie poskytovateľa|
-| | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybraného poskytovateľa|
-| | c) Systém zobrazí operátorovi výpis podrobnosti vybraného poskytovateľa|
-| | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
-| | b) Operátor upraví potrebné údaje o vybranom poskytovateľovi a potvrdí odoslanie formulára |
+| Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
+| Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia poskytovateľa“ |
+| | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“,  „Zobraziť poskytovateľa“  |
+| | 3.	a) Užívateľ vyberie možnosť „Pridať poskytovateľa“|
+| |     b) Užívateľ vyberie možnosť „Upraviť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich čísel a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce upraviť|
+| |     c) Užívateľ vyberie možnosť „Zobraziť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich čísel a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce zobraziť |
+| | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie poskytovateľa|
+| | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného poskytovateľa|
+| | c) Systém zobrazí užívateľovi výpis podrobností vybraného poskytovateľa|
+| | 5.  a) Užívateľ vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
+| | b) Užívateľ upraví potrebné údaje o vybranom poskytovateľovi a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých poskytovateľov|
 | | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých poskytovateľov|
 |Výstupné podmienky: | Zaevidované:|
-| | a)	Rozšírenie databázy poskytovateľov o nový záznam|
-| | b)	Aktualizácia poskytovateľa v databáze|
-|Alternatívne scenáre: | V bode 5|
+| | a)	rozšírenie databázy poskytovateľov o nový záznam|
+| | b)	aktualizácia poskytovateľa v databáze|
+|Alternatívne scenáre: |V bode 5:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
 
 | Use Case:| Administrácia služieb |
 | --- | --- | 
@@ -181,16 +182,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.| 
 | | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4b.| 
 | | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4b.| 
-
-| Use Case:| Zobraziť zoznam úkonov |
-| --- | --- | 
-| Stručný opis:  | Systém zobrazí poskytovateľovi zoznam všetkých ponúkaných služieb| 
-| Aktéri:  | Poskytovateľ| 
-| Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Poskytovateľ prihlásený do systému | 
-| Hlavný scenár:  | 1.	Prihlásený poskytovateľ si z ponuky vyberie možnosť „Zobraziť zoznam úkonov“| 
-|  | 2.	Systém zobrazí všetky aktuálne ponúkané služby| 
-| Výstupné podmienky:  | Výpis zoznamu úkonov | 
 
 | Use Case:| Vložiť záznam o poskytnutej službe |
 | --- | --- | 

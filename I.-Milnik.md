@@ -89,7 +89,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
   * Java SE 11 alebo vyššie
 ## 1.4 Use case
 ## 1.4.1 Use case model
-![usecase_3milnik_final v12345678](https://user-images.githubusercontent.com/36454856/53999913-a21eff00-4145-11e9-87d0-fb3ef9141a42.jpg)
+![usecase_1milnik_final_edition](https://user-images.githubusercontent.com/36454856/54022206-3f078980-4192-11e9-91f7-0b5e2a2b5e51.jpg)
 
 ## 1.4.2 Use Case scenáre
 | Use Case:| Administrácia člena |
@@ -243,6 +243,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)
 
 ## 1.6 Analytický model tried
-![analytickyclass_miso_final1](https://user-images.githubusercontent.com/36454856/53999044-3d15da00-4142-11e9-8ad3-c048b0a8cceb.jpg)
+![analyticky_final_final](https://user-images.githubusercontent.com/36454856/54022209-4038b680-4192-11e9-9e32-7276c757ccb7.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy

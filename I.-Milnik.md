@@ -237,7 +237,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich kódov ID.| 
 | | 3.	Manažér si z ponuky vyberie člena, ktorého výkaz si chce zobraziť.|
 | | 4.	Systém zobrazí manažérovi požadovaný týždenný výkaz člena| 
-|Výstupné podmienky:  |Vyžiadaný týždennývýkaz je zobrazený manažérovi|
+|Výstupné podmienky:  |Vyžiadaný týždenný výkaz je zobrazený manažérovi|
 
 ## 1.5 Objektový model dómeny
 ![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)

@@ -95,22 +95,22 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | Use Case:| Administrácia člena |
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie/aktualizovanie členstva členov v databáze | 
-| Aktéri:  | Operátor | 
+| Aktéri:  | Operátor, Manažér | 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor | 
-| Hlavný scenár: | 1. Operátor si vyberie z ponuky možnosť „Administrácia člena“ |
-| | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Pridať člena“, „Upraviť člena“,  „Zobraziť člena“ a „Aktualizovať členstvo“  |
-| | 3.	a) Operátor vyberie možnosť „Pridať člena“|
-| |     b) Operátor vyberie možnosť „Upraviť člena“, systém následne zobrazí operátorovi ponuku všetkých členov a ich čísel a operátor si z ponuky vyberie člena, ktorého chce upraviť|
-| |     c) Operátor vyberie možnosť „Zobraziť člena“, systém následne zobrazí operátorovi ponuku všetkých členov a ich čísel a operátor si z ponuky vyberie člena, ktorého chce zobraziť |
-| |     d) Operátor vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí operátorovi ponuku všetkých neaktívnych členov a ich čísel a operátor si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
-| | 4.	a) Systém zobrazí operátorovi formulár pre pridanie člena s možnosťou výberu typu a dĺžky členstva|
-| | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybraného člena|
-| | c) Systém zobrazí operátorovi výpis podrobností vybraného člena|
+| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor alebo Manažér | 
+| Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia člena“ |
+| | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať člena“, „Upraviť člena“,  „Zobraziť člena“ a „Aktualizovať členstvo“  |
+| | 3.	a) Užívateľ vyberie možnosť „Pridať člena“|
+| |     b) Užívateľ vyberie možnosť „Upraviť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce upraviť|
+| |     c) Užívateľ vyberie možnosť „Zobraziť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce zobraziť |
+| |     d) Užívateľ vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí užívateľovi ponuku všetkých neaktívnych členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
+| | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie člena s možnosťou výberu typu a dĺžky členstva|
+| | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného člena|
+| | c) Systém zobrazí užívateľovi výpis podrobností vybraného člena|
 | | d) Systém zobrazí údaje o členovi a možnosť výberu zmeny typu, dĺžky a platnosti členstva |
-| | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
-| | b) Operátor upraví potrebné údaje o vybranom členovi a potvrdí odoslanie formulára |
-| |d) Operátor vyberie typ, dĺžku a platnosť členstva a potvrdí odoslanie formulára |
+| | 5.  a) Užívateľ vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
+| | b) Užívateľ upraví potrebné údaje o vybranom členovi a potvrdí odoslanie formulára |
+| |d) Užívateľ zmení členstvo na platné a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých členov|
 | | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých členov|
 |  | d) Systém uloží zmeny do databázy členov a zobrazí výpis všetkých členov |
@@ -118,33 +118,15 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | a)	rozšírenie databázy členov o nový záznam|
 | | b)	aktualizácia člena v databáze|
 | | d)	Aktualizované členstvo v databáze členov|
-|Alternatívne scenáre: | V bode 5a:|
-|| A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4a.|
-|| B)	Ak operátor zadá číslo člena iné ako 9-miestne číslo, systém mu vypíše „Číslo člena nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4a.|
-|| C)	Ak číslo člena obsahuje iné znaky ako čísla, systém mu vypíše „Číslo člena nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4a.|
-|| D)	Ak meno člena je dlhšie ako 25 znakov, systém mu vypíše „Meno člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.“|
-|| E)	Ak meno člena obsahuje iné znaky ako písmená, systém mu vypíše „Meno člena nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4a.|
-|| F)	Ak ulica člena je dlhšia ako 25 znakov, systém mu vypíše „Ulica člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
-|| G)	Ak PSČ člena je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4a.|
-|| H)	Ak PSČ člena obsahuje iné znaky ako čísla, systém mu vypíše „PSČ člena nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4a.|
-|| I)	Ak mesto člena je dlhšie ako 25 znakov, systém mu vypíše „Mesto člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
-| | V bode 5b:|
-|| A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4b.|
-|| B)	Ak operátor zadá číslo člena iné ako 9-miestne číslo, systém mu vypíše „Číslo člena nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4b.|
-|| C)	Ak číslo člena obsahuje iné znaky ako čísla, systém mu vypíše „Číslo člena nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4b.|
-|| D)	Ak meno člena je dlhšie ako 25 znakov, systém mu vypíše „Meno člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.“|
-|| E)	Ak meno člena obsahuje iné znaky ako písmená, systém mu vypíše „Meno člena nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.|
-|| F)	Ak ulica člena je dlhšia ako 25 znakov, systém mu vypíše „Ulica člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
-|| G)	Ak PSČ člena je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4b.|
-|| H)	Ak PSČ člena obsahuje iné znaky ako čísla, systém mu vypíše „PSČ člena nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.|
-|| I)	Ak mesto člena je dlhšie ako 25 znakov, systém mu vypíše „Mesto člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
+|Alternatívne scenáre: |V bode 5:|
+| V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
 
 | Use Case:| Administrácia poskytovateľov |
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie poskytovateľov v databáze | 
-| Aktéri:  | Operátor | 
+| Aktéri:  | Operátor, Manažér | 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor | 
+| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor alebo Manažér | 
 | Hlavný scenár: | 1. Operátor si vyberie z ponuky možnosť  „Administrácia poskytovateľa“ |
 | | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“ a „Zobraziť poskytovateľa“|
 | | 3.	a) Operátor vyberie možnosť „Pridať poskytovateľa“|
@@ -160,26 +142,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |Výstupné podmienky: | Zaevidované:|
 | | a)	Rozšírenie databázy poskytovateľov o nový záznam|
 | | b)	Aktualizácia poskytovateľa v databáze|
-|Alternatívne scenáre: | V bode 5a:|
-|| A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4a.|
-|| B)	Ak operátor zadá číslo poskytovateľa iné ako 9-miestne číslo, systém mu vypíše „Číslo poskytovateľa nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4a.|
-|| C)	Ak číslo poskytovateľa obsahuje iné znaky ako čísla, systém mu vypíše „Číslo poskytovateľa nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4a.|
-|| D)	Ak meno poskytovateľa je dlhšie ako 25 znakov, systém mu vypíše „Meno poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
-|| E)	Ak meno poskytovateľa obsahuje iné znaky ako písmená, systém mu vypíše „Meno poskytovateľa nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4a.|
-|| F)	Ak ulica poskytovateľa je dlhšia ako 25 znakov, systém mu vypíše „Ulica poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
-|| G)	Ak PSČ poskytovateľa je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4a.||
-|| H)	Ak PSČ poskytovateľa obsahuje iné znaky ako čísla, systém mu vypíše „PSČ poskytovateľa nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4a.|
-|| I)	Ak mesto poskytovateľa je dlhšie ako 25 znakov, systém mu vypíše „Mesto poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.|
-| | V bode 5b:|
-|| A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4b.|
-|| B)	Ak operátor zadá číslo poskytovateľa iné ako 9-miestne číslo, systém mu vypíše „Číslo poskytovateľa nezodpovedá stanovenej dĺžke! Vložte 9 číslic“ a vráti ho do bodu 4b.|
-|| C)	Ak číslo poskytovateľa obsahuje iné znaky ako čísla, systém mu vypíše „Číslo poskytovateľa nesmie obsahovať iné znaky ako čísla“ a vráti ho do bodu 4b.|
-|| D)	Ak meno poskytovateľa je dlhšie ako 25 znakov, systém mu vypíše „Meno poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
-|| E)	Ak meno poskytovateľa obsahuje iné znaky ako písmená, systém mu vypíše „Meno poskytovateľa nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.|
-|| F)	Ak ulica poskytovateľa je dlhšia ako 25 znakov, systém mu vypíše „Ulica poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
-|| G)	Ak PSČ poskytovateľa je dlhšie ako 5 znakov, systém mu vypíše „PSČ nezodpovedá stanovenej dĺžke! Vložte 5 čísel.“ a vráti ho do bodu 4b.|
-|| H)	Ak PSČ poskytovateľa obsahuje iné znaky ako čísla, systém mu vypíše „PSČ poskytovateľa nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.|
-|| I)	Ak mesto poskytovateľa je dlhšie ako 25 znakov, systém mu vypíše „Mesto poskytovateľa nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.|
+|Alternatívne scenáre: | V bode 5|
 
 | Use Case:| Administrácia služieb |
 | --- | --- | 

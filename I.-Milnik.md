@@ -250,3 +250,9 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | 4.	Systém zobrazí manažérovi požadovaný výkaz člena| 
 |Výstupné podmienky:  |Vyžiadaný výkaz je zobrazený manažérovi| 
 
+## 1.5 Objektový model dómeny
+![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)
+
+## 1.6 Analytický model tried
+
+## 1.7 Analytické sekvenčné diagramy

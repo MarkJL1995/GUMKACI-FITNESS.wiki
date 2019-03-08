@@ -104,7 +104,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | |     b) Užívateľ vyberie možnosť „Upraviť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce upraviť|
 | |     c) Užívateľ vyberie možnosť „Zobraziť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce zobraziť |
 | |     d) Užívateľ vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí užívateľovi ponuku všetkých neaktívnych členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
-| | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie člena s možnosťou výberu typu a dĺžky členstva|
+| | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie člena|
 | | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného člena|
 | | c) Systém zobrazí užívateľovi výpis podrobností vybraného člena|
 | | d) Systém zobrazí údaje o členovi a možnosť platnosti členstva |

@@ -254,5 +254,6 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)
 
 ## 1.6 Analytický model tried
+![analytickyclass_miso_final1](https://user-images.githubusercontent.com/36454856/53999044-3d15da00-4142-11e9-8ad3-c048b0a8cceb.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy

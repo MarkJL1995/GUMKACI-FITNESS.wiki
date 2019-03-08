@@ -120,7 +120,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | d)	Aktualizované členstvo v databáze členov|
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-|Alternatívne scenáre: |V bode 5b:|
+||V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia poskytovateľa |
@@ -146,7 +146,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | b)	aktualizácia poskytovateľa v databáze|
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-|Alternatívne scenáre: |V bode 5b:|
+||V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia služieb |
@@ -172,7 +172,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | b)	Aktualizácia služby v databáze| 
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-|Alternatívne scenáre: |V bode 5b:|
+||V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Vložiť záznam o poskytnutej službe |

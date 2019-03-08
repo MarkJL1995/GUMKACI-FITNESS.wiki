@@ -101,9 +101,9 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia člena“ |
 | | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať člena“, „Upraviť člena“,  „Zobraziť člena“ a „Aktualizovať členstvo“  |
 | | 3.	a) Užívateľ vyberie možnosť „Pridať člena“|
-| |     b) Užívateľ vyberie možnosť „Upraviť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce upraviť|
-| |     c) Užívateľ vyberie možnosť „Zobraziť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého chce zobraziť |
-| |     d) Užívateľ vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí užívateľovi ponuku všetkých neaktívnych členov a ich čísel a užívateľ si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
+| |     b) Užívateľ vyberie možnosť „Upraviť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich kódov ID a užívateľ si z ponuky vyberie člena, ktorého chce upraviť|
+| |     c) Užívateľ vyberie možnosť „Zobraziť člena“, systém následne zobrazí užívateľovi ponuku všetkých členov a ich kódov ID a užívateľ si z ponuky vyberie člena, ktorého chce zobraziť |
+| |     d) Užívateľ vyberie možnosť  „Aktualizovať členstvo“ , systém následne zobrazí užívateľovi ponuku všetkých neaktívnych členov ich kódov ID a užívateľ si z ponuky vyberie člena, ktorého členstvo chce aktualizovať |
 | | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie člena|
 | | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného člena|
 | | c) Systém zobrazí užívateľovi výpis podrobností vybraného člena|
@@ -118,8 +118,10 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | a)	rozšírenie databázy členov o nový záznam|
 | | b)	aktualizácia člena v databáze|
 | | d)	Aktualizované členstvo v databáze členov|
-|Alternatívne scenáre: |V bode 5:|
-| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
+|Alternatívne scenáre: |V bode 5a:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
+|Alternatívne scenáre: |V bode 5b:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia poskytovateľa |
 | --- | --- | 
@@ -128,10 +130,10 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | Vedľajší aktéri: | - | 
 | Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
 | Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť „Administrácia poskytovateľa“ |
-| | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“,  „Zobraziť poskytovateľa“  |
+| | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať poskytovateľa“, „Upraviť poskytovateľa“ a „Zobraziť poskytovateľa“  |
 | | 3.	a) Užívateľ vyberie možnosť „Pridať poskytovateľa“|
-| |     b) Užívateľ vyberie možnosť „Upraviť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich čísel a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce upraviť|
-| |     c) Užívateľ vyberie možnosť „Zobraziť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich čísel a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce zobraziť |
+| |     b) Užívateľ vyberie možnosť „Upraviť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich kódov ID a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce upraviť|
+| |     c) Užívateľ vyberie možnosť „Zobraziť poskytovateľa“, systém následne zobrazí užívateľovi ponuku všetkých poskytovateľov a ich kódov ID a užívateľ si z ponuky vyberie poskytovateľa, ktorého chce zobraziť |
 | | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie poskytovateľa|
 | | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybraného poskytovateľa|
 | | c) Systém zobrazí užívateľovi výpis podrobností vybraného poskytovateľa|
@@ -142,46 +144,36 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |Výstupné podmienky: | Zaevidované:|
 | | a)	rozšírenie databázy poskytovateľov o nový záznam|
 | | b)	aktualizácia poskytovateľa v databáze|
-|Alternatívne scenáre: |V bode 5:|
-| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4|
+|Alternatívne scenáre: |V bode 5a:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
+|Alternatívne scenáre: |V bode 5b:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia služieb |
 | --- | --- | 
 | Stručný opis:  | Pridanie/úprava/zobrazenie služieb v databáze| 
-| Aktéri:  | Operátor | 
+| Aktéri:  | Operátor, Manažér | 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: | Prihlásenie sa do systému ako Operátor | 
-| Hlavný scenár: | 1. Operátor si vyberie z ponuky možnosť  „Administrácia služby“ |
-| | 2.	Systém zobrazí operátorovi ponuku s možnosťami „Pridať službu“, „Upraviť službu“ a „Zobraziť službu“|
-| | 3.	a) Operátor vyberie možnosť „Pridať službu“|
-| |     b) Operátor vyberie možnosť „Upraviť službu“, systém následne zobrazí operátorovi ponuku všetkých služieb a ich kódov a operátor si z ponuky vyberie službu, ktorú chce upraviť|
-| |     c) Operátor vyberie možnosť „Zobraziť službu“, systém následne zobrazí operátorovi ponuku všetkých služieb a ich kódov a operátor si z ponuky vyberie službu, ktorú chce zobraziť |
-| | 4.	a) Systém zobrazí operátorovi formulár pre pridanie služby|
-| | b) Systém zobrazí operátorovi formulár s načítanými aktuálnymi údajmi vybranej služby|
-| | c) Systém zobrazí operátorovi výpis podrobnosti vybranej služby|
-| | 5.  a) Operátor vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
-| | b) Operátor upraví potrebné údaje o vybranej službe a potvrdí odoslanie formulára |
+| Vstupné podmienky: | Prihlásenie sa do systému ako užívateľ (Operátor alebo Manažér) | 
+| Hlavný scenár: | 1. Užívateľ si vyberie z ponuky možnosť  „Administrácia služby“ |
+| | 2.	Systém zobrazí užívateľovi ponuku s možnosťami „Pridať službu“, „Upraviť službu“ a „Zobraziť službu“|
+| | 3.	a) Užívateľ vyberie možnosť „Pridať službu“|
+| |     b) Užívateľ vyberie možnosť „Upraviť službu“, systém následne zobrazí užívateľovi ponuku všetkých služieb a ich kódov ID a užívateľ si z ponuky vyberie službu, ktorú chce upraviť|
+| |     c) Užívateľ vyberie možnosť „Zobraziť službu“, systém následne zobrazí užívateľovi ponuku všetkých služieb a ich kódov ID a užívateľ si z ponuky vyberie službu, ktorú chce zobraziť |
+| | 4.	a) Systém zobrazí užívateľovi formulár pre pridanie služby|
+| | b) Systém zobrazí užívateľovi formulár s načítanými aktuálnymi údajmi vybranej služby|
+| | c) Systém zobrazí užívateľovi výpis podrobnosti vybranej služby|
+| | 5.  a) Užívateľ vyplní všetky povinné polia vo formulári a potvrdí odoslanie formulára|
+| | b) Užívateľ upraví potrebné údaje o vybranej službe a potvrdí odoslanie formulára |
 | | 6. a) Systém zapíše do databázy nový záznam a zobrazí výpis všetkých služieb|
 | | b) Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých služieb|
 |Výstupné podmienky:  | Zaevidované:| 
 | |a)	Rozšírenie databázy služieb o nový záznam | 
 | | b)	Aktualizácia služby v databáze| 
-|Alternatívne scenáre:| V bode 5a:| 
-| | A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4a.| 
-| | B)	Ak operátor zadá kód služby iný ako 6-miestne číslo, systém mu vypíše „Kód služby nezodpovedá stanovenej dĺžke! Vložte 6 číslic.“ a vráti ho do bodu 4a.| 
-| |C)	Ak kód služby obsahuje iné znaky ako čísla, systém mu vypíše „Kód služby nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4a.| 
-| | D)	Ak názov služby je dlhší ako 25 znakov, systém mu vypíše „Názov služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4a.| 
-| | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4a.| 
-| | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4a.| 
-| | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4a.| 
-|Alternatívne scenáre:| V bode 5b:| 
-| | A)	Ak operátor nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 4b.| 
-| | B)	Ak operátor zadá kód služby iný ako 6-miestne číslo, systém mu vypíše „Kód služby nezodpovedá stanovenej dĺžke! Vložte 6 číslic.“ a vráti ho do bodu 4b.| 
-| |C)	Ak kód služby obsahuje iné znaky ako čísla, systém mu vypíše „Kód služby nesmie obsahovať iné znaky ako čísla.“ a vráti ho do bodu 4b.| 
-| | D)	Ak názov služby je dlhší ako 25 znakov, systém mu vypíše „Názov služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 4b.| 
-| | E)	Ak názov služby obsahuje iné znaky ako písmená, systém mu vypíše „Názov služby nemôže obsahovať iné znaky ako písmená!“ a vráti ho do bodu 4b.| 
-| | F)	Ak poplatok za službu obsahuje iné znaky ako čísla a desatinnú čiarku, systém mu vypíše „Poplatok za službu nesmie obsahovať iné znaky ako čísla a desatinnú čiarku.“ a vráti ho do bodu 4b.| 
-| | G)	Ak poplatok za službu je rovný nule alebo väčší ako 999,99 €, systém mu vypíše „Zadali ste nesprávny poplatok!“ a vráti ho do bodu 4b.| 
+|Alternatívne scenáre: |V bode 5a:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
+|Alternatívne scenáre: |V bode 5b:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Vložiť záznam o poskytnutej službe |
 | --- | --- | 

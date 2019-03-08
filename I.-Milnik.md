@@ -120,7 +120,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | d)	Aktualizované členstvo v databáze členov|
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-||V bode 5b:|
+| |V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia poskytovateľa |
@@ -146,7 +146,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | b)	aktualizácia poskytovateľa v databáze|
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-||V bode 5b:|
+| |V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Administrácia služieb |
@@ -172,7 +172,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 | | b)	Aktualizácia služby v databáze| 
 |Alternatívne scenáre: |V bode 5a:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4a|
-||V bode 5b:|
+|Alternatívne scenáre: |V bode 5b:|
 | | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 4b|
 
 | Use Case:| Vložiť záznam o poskytnutej službe |
@@ -186,61 +186,58 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |  |3.	Poskytovateľ vyplní údaje o poskytnutej službe a potvrdí odoslanie formulára |
 |  |4.	Systém vloží nový záznam do databázy|
 | Výstupné podmienky:  | Vložený záznam o poskytnutej službe|
-| Alternatívne scenáre: | V bode 3:|
-|  | A)	Ak poskytovateľ nezadá všetky povinné polia, systém mu vypíše „Vyplňte všetky povinné polia!“ a vráti ho do bodu 2|
-|  | B)	ak číslo člena neobsahuje 9 číslic, systém vypíše „Číslo člena nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
-|  | C)	ak kód služby neobsahuje 6 číslic, systém vypíše „Kód služby nezodpovedá stanovenej dĺžke!“ a vráti ho do bodu 2|
-|  | D)	ak poskytovateľ vloží chybný dátum, systém zobrazí upozornenie „Zadajte platný dátum v nasledujúcom formáte: dd.mm.rrrr“ a vráti ho do bodu 2|
+|Alternatívne scenáre: |V bode 3:|
+| | V prípade nesprávnych údajov vypíše užívateľovi chybovú hlášku a vráti ho do bodu 2|
 
-| Use Case:| Vytvoriť výkazy |
+| Use Case:| Vytvoriť týždenné výkazy |
 | --- | --- | 
 | Stručný opis:  | Vytvorenie týždenných výkazov| 
 | Aktéri:  | Čas| 
 | Vedľajší aktéri: | - | 
 | Vstupné podmienky: |Nastal prednastavený čas vytvárania výkazov| 
-| Hlavný scenár:  | 1.	Systém vygeneruje v pondelok v noci o 00:00 nasledovné výkazy za uplynulý pracovný týždeň| 
-| | 1.1	VÝKAZ ČLENA| 
-| | 1.2	VÝKAZ POSKYTOVATEĽA| 
-| | 1.3	SUMÁRNY VÝKAZ (pre manažéra)| 
+| Hlavný scenár:  | 1.	Systém vygeneruje v pondelok v noci o 00:00 nasledovné výkazy za uplynulý pracovný týždeň:| 
+| | 1.1	TÝŽDENNÝ VÝKAZ ČLENA | 
+| | 1.2	TÝŽDENNÝ VÝKAZ POSKYTOVATEĽA | 
+| | 1.3	TÝŽDENNÝ VÝKAZ PLATIEB (pre manažéra)| 
 |Výstupné podmienky:  |Vytvorené výkazy sú dostupné podľa používateľských práv.| 
 
-| Use Case:| Zobraziť súhrnný výkaz |
+| Use Case:| Týždenný výkaz platieb |
 | --- | --- | 
-| Stručný opis:  | Zobrazenie sumárneho výkazu | 
+| Stručný opis:  | Zobrazenie týždenného výkazu platieb | 
 | Aktéri:  | Manažér| 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Sumárny výkaz je vygenerovaný| 
+| Vstupné podmienky: | Týždenný výkaz platieb je vygenerovaný| 
 | |Manažér je prihlásený v systéme| 
-| Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť sumárny výkaz “| 
-| | 2.	Systém mu zobrazí sumárny výkaz za posledný ukončený týždeň| 
-|Výstupné podmienky:  |Sumárny výkaz zobrazený manažérovi| 
+| Hlavný scenár:  | 1.	Po prihlásení do systému manažér zvolí možnosť „Zobraziť týždenný výkaz platieb“| 
+| | 2.	Systém mu zobrazí týždenný výkaz platieb za posledný ukončený týždeň| 
+|Výstupné podmienky:  | Týždenný výkaz platieb zobrazený manažérovi| 
 
-| Use Case:| Zobraziť výkaz poskytovateľa |
+| Use Case:| Týždenný výkaz poskytovateľa |
 | --- | --- | 
-| Stručný opis:  | Zobrazenie výkazu vybraného poskytovateľa| 
-| Aktéri:  | Poskytovateľ| 
-| Vedľajší aktéri: | Manažér | 
-| Vstupné podmienky: |Vygenerované výkazyza uplynulý týždeň| 
+| Stručný opis:  | Zobrazenie týždenného výkazu vybraného poskytovateľa| 
+| Aktéri:  | Manažér, Poskytovateľ| 
+| Vedľajší aktéri: | - | 
+| Vstupné podmienky: |Vygenerované týždenné výkazy za uplynulý týždeň| 
 | |Poskytovateľ alebo manažér prihlásený v systéme| 
-| Hlavný scenár:  | 1. Po prihlásení do systému si poskytovateľ/manažér zvolí „Vyžiadať výkaz poskytovateľa“ | 
-| | 2.	Systém zobrazí poskytovateľovi/manažérovi požadovaný výkaz poskytovateľa| 
-|Výstupné podmienky:  |Vyžiadaný výkaz je zobrazený poskytovateľovi/manažérovi| 
+| Hlavný scenár:  | 1. Po prihlásení do systému si manažér/poskytovateľ zvolí „Vyžiadať týždenný výkaz poskytovateľa“ | 
+| | 2.	Systém zobrazí manažérovi/poskytovateľovi požadovaný týždenný výkaz poskytovateľa| 
+|Výstupné podmienky:  |Vyžiadaný týždenný výkaz je zobrazený manažérovi/poskytovateľovi| 
 |Alternatívne scenáre:| po bode 1:| 
-| | A)	Systém pri manažérovi zobrazí ponuku všetkých poskytovateľov a ich čísel.| 
+| | A)	Systém pri manažérovi zobrazí ponuku všetkých poskytovateľov a ich kódov ID.| 
 | | B)	Manažér si z ponuky vyberie poskytovateľa, ktorého výkaz si chce zobraziť a scenár sa presunie do bodu 2.| 
 
-| Use Case:| Zobraziť výkaz člena|
+| Use Case:| Týždenný výkaz člena|
 | --- | --- | 
-| Stručný opis:  | Zobrazenie výkazu vybraného člena| 
+| Stručný opis:  | Zobrazenie týždenného výkazu vybraného člena| 
 | Aktéri:  | Manažér| 
 | Vedľajší aktéri: | - | 
-| Vstupné podmienky: |Vygenerované výkazy za uplynulý týždeň| 
+| Vstupné podmienky: |Vygenerované týždenné výkazy za uplynulý týždeň| 
 | |Manažér prihlásený v systéme| 
-| Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať výkaz člena“ | 
-| | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich čísel.| 
-| | 3.	Manažér si z ponuky vyberie člena, ktorého výkaz si chce zobraziť|
-| | 4.	Systém zobrazí manažérovi požadovaný výkaz člena| 
-|Výstupné podmienky:  |Vyžiadaný výkaz je zobrazený manažérovi| 
+| Hlavný scenár:  | 1.	Po prihlásení do systému si manažér vyberie možnosť „Vyžiadať týždenný výkaz člena“ | 
+| | 2.	Systém manažérovi zobrazí ponuku všetkých členov a ich kódov ID.| 
+| | 3.	Manažér si z ponuky vyberie člena, ktorého výkaz si chce zobraziť.|
+| | 4.	Systém zobrazí manažérovi požadovaný týždenný výkaz člena| 
+|Výstupné podmienky:  |Vyžiadaný týždennývýkaz je zobrazený manažérovi|
 
 ## 1.5 Objektový model dómeny
 ![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)

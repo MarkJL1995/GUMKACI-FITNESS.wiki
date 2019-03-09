@@ -254,5 +254,5 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 1.7.5 Týždenný výkaz poskytovateľa
 ![poskytovatel_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077527-04007580-42ba-11e9-8da7-33530cf061c2.jpg)
 
-### 1.7.6 Týždenné výkazy bez manažéra
+### 1.7.6 Týždenné výkazy pre manažéra
 ![manažér_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077534-18447280-42ba-11e9-9d31-5bb73ac9b469.jpg)

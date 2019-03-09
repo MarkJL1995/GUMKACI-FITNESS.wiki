@@ -248,6 +248,11 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 1.7.3 Administrácia služby
 ![Administrácia-služby_github_final](https://user-images.githubusercontent.com/36454856/54077490-80468900-42b9-11e9-8f4a-ee5ab1cb5449.jpg)
 
-### 1.7.4 Administrácia člena
-### 1.7.5 Administrácia člena
-### 1.7.6 Administrácia člena
+### 1.7.4 Vloženie poskytnutej služby
+![Pridat_posk_sluzby_github_final](https://user-images.githubusercontent.com/36454856/54077519-e4694d00-42b9-11e9-9ed5-6ae7933f98bf.jpg)
+
+### 1.7.5 Týždenný výkaz poskytovateľa
+![poskytovatel_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077527-04007580-42ba-11e9-8da7-33530cf061c2.jpg)
+
+### 1.7.6 Týždenné výkazy bez manažéra
+![manažér_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077534-18447280-42ba-11e9-9d31-5bb73ac9b469.jpg)

@@ -232,9 +232,10 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |Výstupné podmienky:  |Vyžiadaný týždenný výkaz je zobrazený manažérovi|
 
 ## 1.5 Objektový model dómeny
-![domenovy_miso](https://user-images.githubusercontent.com/36454856/53998883-b2cd7600-4141-11e9-8d3f-634e93521c08.jpg)
+![Domenovy_github_final](https://user-images.githubusercontent.com/36454856/54077463-cfd88500-42b8-11e9-88c1-0eb1cfb22e39.jpg)
+
 
 ## 1.6 Analytický model tried
-![analyticky_final_final](https://user-images.githubusercontent.com/36454856/54022209-4038b680-4192-11e9-9e32-7276c757ccb7.jpg)
+![Analyticky_github_final](https://user-images.githubusercontent.com/36454856/54077462-cfd88500-42b8-11e9-87b4-60bb88f587ea.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy

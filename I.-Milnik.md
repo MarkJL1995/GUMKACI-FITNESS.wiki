@@ -239,3 +239,15 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![Analyticky_github_final](https://user-images.githubusercontent.com/36454856/54077462-cfd88500-42b8-11e9-87b4-60bb88f587ea.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy
+### 1.7.1 Administrácia člena
+![Administrácia-člena_github_final](https://user-images.githubusercontent.com/36454856/54077480-568d6200-42b9-11e9-94fb-763357921d3b.jpg)
+
+### 1.7.2 Administrácia poskytovateľa
+![Administrácia-poskytovateľa_github_final](https://user-images.githubusercontent.com/36454856/54077484-6b69f580-42b9-11e9-8d4d-5d644a923e36.jpg)
+
+### 1.7.3 Administrácia služby
+![Administrácia-služby_github_final](https://user-images.githubusercontent.com/36454856/54077490-80468900-42b9-11e9-8f4a-ee5ab1cb5449.jpg)
+
+### 1.7.4 Administrácia člena
+### 1.7.5 Administrácia člena
+### 1.7.6 Administrácia člena

@@ -240,7 +240,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 
 ## 1.7 Analytické sekvenčné diagramy
 ### 1.7.1 Administrácia člena
-![Administrácia-člena_github_final](https://user-images.githubusercontent.com/36454856/54077480-568d6200-42b9-11e9-94fb-763357921d3b.jpg)
+![Administrácia-člena_github_final](https://user-images.githubusercontent.com/36454856/54085343-78c8c380-433d-11e9-8926-605415ddda3e.jpg)
 
 ### 1.7.2 Administrácia poskytovateľa
 ![Administrácia-poskytovateľa_github_final](https://user-images.githubusercontent.com/36454856/54077484-6b69f580-42b9-11e9-8d4d-5d644a923e36.jpg)

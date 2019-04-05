@@ -419,6 +419,8 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 ### 3.1.6.1 Týždenný výkaz člena
 ![38](https://user-images.githubusercontent.com/36454856/55595771-9a9f4580-5745-11e9-882c-36dd70e66d90.jpg)
 
+## 2.5 Aplikačný objektový model
+
 ## 2.6 Viacvrstvový class diagram
 ![diagram package-1](https://user-images.githubusercontent.com/36454856/55656312-c29ab180-57f6-11e9-8a7a-465b46ac1b28.jpg)
 

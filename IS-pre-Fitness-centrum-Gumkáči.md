@@ -257,6 +257,28 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![manažér_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077534-18447280-42ba-11e9-9d31-5bb73ac9b469.jpg)
 
 # 2 Druhý miľník
+## 2.1 Activity diagram
+### 2.1.1 Administrácia členov
+![administraciaclenov](https://user-images.githubusercontent.com/36454856/55596936-8eb68200-574b-11e9-999e-17fa92af99b3.jpg)
+
+### 2.1.2 Administrácia poskytovateľov
+![administraciaposkytovatelov](https://user-images.githubusercontent.com/36454856/55596937-8eb68200-574b-11e9-95d3-f458d0bd3a94.jpg)
+
+### 2.1.3 Administrácia služieb
+![administraciasluzieb](https://user-images.githubusercontent.com/36454856/55596939-8eb68200-574b-11e9-8794-226895f8d233.jpg)
+
+### 2.1.4 Vložiť záznam o poskytnutej službe
+![Vloz_zaznam_o_posk_sluzbe](https://user-images.githubusercontent.com/36454856/55596944-8f4f1880-574b-11e9-8887-b05e3ef92544.jpg)
+
+### 2.1.5 Týždenný výkaz platieb
+![tyzdenne_vykazy_platieb](https://user-images.githubusercontent.com/36454856/55596941-8eb68200-574b-11e9-998f-ccd99a27de21.jpg)
+
+### 2.1.6 Týždenný výkaz poskytovateľa
+![tyzdenne_vykazy_poskyt](https://user-images.githubusercontent.com/36454856/55596943-8f4f1880-574b-11e9-916f-f6366cc5dd1f.jpg)
+
+### 2.1.7 Týždenný výkaz člena
+![tyzdenne_vykazy_clena](https://user-images.githubusercontent.com/36454856/55596940-8eb68200-574b-11e9-958b-675c252eaeb5.jpg)
+
 ## 2.4 Návrh používateľského rozhrania
 
 ### 0. Menu

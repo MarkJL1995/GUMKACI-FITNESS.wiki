@@ -375,3 +375,6 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 ### 3.1.6.1 Týždenný výkaz člena
 ![38](https://user-images.githubusercontent.com/36454856/55595771-9a9f4580-5745-11e9-882c-36dd70e66d90.jpg)
 
+## 2.7 Návrh architektúry
+### 2.7.1 Deployment diagram
+![56275882_580188395833996_419107414164373504_n](https://user-images.githubusercontent.com/36454856/55596720-49de1b80-574a-11e9-8064-88d734e6b78f.png)

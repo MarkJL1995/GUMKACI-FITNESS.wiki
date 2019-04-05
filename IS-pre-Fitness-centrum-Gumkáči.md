@@ -279,6 +279,28 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 2.1.7 Týždenný výkaz člena
 ![tyzdenne_vykazy_clena](https://user-images.githubusercontent.com/36454856/55596940-8eb68200-574b-11e9-958b-675c252eaeb5.jpg)
 
+## 2.3 Stavové diagramy objektov aplikácie
+### 2.3.1 Administrácia členov
+![adm_člena_stavový](https://user-images.githubusercontent.com/36454856/55640633-586d1700-57cc-11e9-953e-7359989a5560.jpg)
+
+### 2.3.2 Administrácia poskytovateľov
+![adm_posk_stavový](https://user-images.githubusercontent.com/36454856/55640634-586d1700-57cc-11e9-999c-d3322539de71.jpg)
+
+### 2.3.3 Administrácia služieb
+![adm_služieb_stavový](https://user-images.githubusercontent.com/36454856/55640635-5905ad80-57cc-11e9-8751-5d7df47b0b4a.jpg)
+
+### 2.3.4 Vložiť záznam o poskytnutej službe
+![posk_služba_stavový](https://user-images.githubusercontent.com/36454856/55640637-5905ad80-57cc-11e9-8e6a-ec8639a45c67.jpg)
+
+### 2.3.5 Týždenný výkaz platieb
+![týždenný-výkaz-platieb](https://user-images.githubusercontent.com/36454856/55640639-5905ad80-57cc-11e9-9403-979f20bcb21c.jpg)
+
+### 2.3.6 Týždenný výkaz poskytovateľa
+![týždenný-výkaz-poskytovatela](https://user-images.githubusercontent.com/36454856/55640641-599e4400-57cc-11e9-99e3-6d04c784a3ad.jpg)
+
+### 2.3.7 Týždenný výkaz člena
+![týždenný-výkaz-člena](https://user-images.githubusercontent.com/36454856/55640638-5905ad80-57cc-11e9-9660-d46acf9ce8fe.jpg)
+
 ## 2.4 Návrh používateľského rozhrania
 
 ### 0. Menu

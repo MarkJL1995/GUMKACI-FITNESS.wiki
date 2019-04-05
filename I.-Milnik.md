@@ -14,7 +14,7 @@ Náš tím je zložený zo štyroch členov, kde každý jednotlivý člen má v
 
 Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, kde bol zriadený skupinový chat, prostredníctvom ktorého sa posielajú správy alebo prijímajú hovory. Tím sa pravidelne stretáva a prostredníctvom brainstormingu sa tvoria nové nápady a riešia problémy.
 
-# 1 Špecifikácia programového systému
+# 1 Prvý miľník
 ## 1.1 Úvod k špecifikácií funkcií IS
 
 Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
@@ -256,23 +256,48 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 1.7.6 Týždenné výkazy pre manažéra
 ![manažér_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077534-18447280-42ba-11e9-9d31-5bb73ac9b469.jpg)
 
+# 2 Druhý miľník
+## 2.4 Návrh používateľského rozhrania
 
-
-# 1.8 Navigácia aplikáciou
-
+### 0. Menu
 ![01](https://user-images.githubusercontent.com/36454856/55595731-95da9180-5745-11e9-90ff-c9eacd5bf65e.jpg)
+
+### 1. Prihlásenie operátora
 ![02](https://user-images.githubusercontent.com/36454856/55595732-95da9180-5745-11e9-9eef-ca1838cf9b40.jpg)
+
+### 1.1 Menu - operátor
 ![03](https://user-images.githubusercontent.com/36454856/55595733-95da9180-5745-11e9-8742-6b3f1990a581.jpg)
+
+### 1.1.1 Administrácia člena
 ![04](https://user-images.githubusercontent.com/36454856/55595734-95da9180-5745-11e9-8be2-039ccedb7095.jpg)
+
+### 1.1.1.1 Pridať člena
 ![05](https://user-images.githubusercontent.com/36454856/55595736-96732800-5745-11e9-8bc6-992edb93691e.jpg)
+
+### 1.1.1.5 Zobraziť člena
 ![06](https://user-images.githubusercontent.com/36454856/55595737-96732800-5745-11e9-8318-d245f2e8c793.jpg)
+
+### 1.1.1.2 Upraviť člena - výber
 ![07](https://user-images.githubusercontent.com/36454856/55595738-96732800-5745-11e9-8047-95995f2c58d3.jpg)
+
+### 1.1.1.2.1 Upraviť člena 
 ![08](https://user-images.githubusercontent.com/36454856/55595739-970bbe80-5745-11e9-8067-bedf0e817df8.jpg)
+
+### 1.1.1.3 Zobraziť člena - výber
 ![09](https://user-images.githubusercontent.com/36454856/55595740-970bbe80-5745-11e9-905d-5c1eb6bdd123.jpg)
+
+### 1.1.1.3.1 Zobraziť člena
 ![10](https://user-images.githubusercontent.com/36454856/55595741-970bbe80-5745-11e9-83d4-02edb916b626.jpg)
+
+### 1.1.1.4 Aktualizácia členstva - výber
 ![11](https://user-images.githubusercontent.com/36454856/55595742-970bbe80-5745-11e9-9906-b6cee015ecf9.jpg)
+
+### 1.1.1.4.1 Aktualizácia členstva
 ![12](https://user-images.githubusercontent.com/36454856/55595743-970bbe80-5745-11e9-95d6-05ded81ca727.jpg)
+
+### 1.1.2 Administrácia poskytovateľa
 ![13](https://user-images.githubusercontent.com/36454856/55595745-97a45500-5745-11e9-9af2-e310f84c7562.jpg)
+
 ![14](https://user-images.githubusercontent.com/36454856/55595746-97a45500-5745-11e9-9202-c4be63a567a1.jpg)
 ![15](https://user-images.githubusercontent.com/36454856/55595747-97a45500-5745-11e9-8600-60e978ae72a9.jpg)
 ![16](https://user-images.githubusercontent.com/36454856/55595748-97a45500-5745-11e9-8573-784f66694048.jpg)

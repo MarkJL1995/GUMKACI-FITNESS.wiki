@@ -298,29 +298,80 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 1.1.2 Administrácia poskytovateľa
 ![13](https://user-images.githubusercontent.com/36454856/55595745-97a45500-5745-11e9-9af2-e310f84c7562.jpg)
 
+1.1.2.1 Pridať poskytovateľa
 ![14](https://user-images.githubusercontent.com/36454856/55595746-97a45500-5745-11e9-9202-c4be63a567a1.jpg)
+
+1.1.2.4 Zobraziť poskytovateľa
 ![15](https://user-images.githubusercontent.com/36454856/55595747-97a45500-5745-11e9-8600-60e978ae72a9.jpg)
+
+1.1.2.2 Upraviť poskytovateľa - výber
 ![16](https://user-images.githubusercontent.com/36454856/55595748-97a45500-5745-11e9-8573-784f66694048.jpg)
+
+1.1.2.2.1 Upraviť poskytovateľa
 ![17](https://user-images.githubusercontent.com/36454856/55595749-97a45500-5745-11e9-8071-ac926bdd09fa.jpg)
+
+1.1.2.3 Zobraziť poskytovateľa - výber
 ![18](https://user-images.githubusercontent.com/36454856/55595750-983ceb80-5745-11e9-9dbe-5b1f80c5f3cb.jpg)
+
+1.1.2.3.1 Zobraziť poskytovateľa
 ![19](https://user-images.githubusercontent.com/36454856/55595751-983ceb80-5745-11e9-884f-980ecd6bb425.jpg)
+
+1.1.3 Administrácia služieb
 ![20](https://user-images.githubusercontent.com/36454856/55595752-983ceb80-5745-11e9-8784-be326f1d2e7d.jpg)
+
+1.1.3.1 Pridať službu
 ![21](https://user-images.githubusercontent.com/36454856/55595753-983ceb80-5745-11e9-94b4-2ffafd7c9138.jpg)
+
+1.1.3.4 Zobraziť služby
 ![22](https://user-images.githubusercontent.com/36454856/55595754-983ceb80-5745-11e9-8e2c-e5fb2e5d9a79.jpg)
+
+1.1.3.2 Upraviť službu - výber
 ![23](https://user-images.githubusercontent.com/36454856/55595755-98d58200-5745-11e9-8a42-36c945120fd5.jpg)
+
+
 ![24](https://user-images.githubusercontent.com/36454856/55595756-98d58200-5745-11e9-8fe3-b4ba9b0b338c.jpg)
+
+1.1.3.2.1 Upraviť službu
 ![25](https://user-images.githubusercontent.com/36454856/55595757-98d58200-5745-11e9-88b1-e6271c175b9e.jpg)
+
+1.1.3.3 Zobraziť službu - výber
 ![26](https://user-images.githubusercontent.com/36454856/55595758-98d58200-5745-11e9-9886-35a6bcb8a29e.jpg)
+
+1.1.3.3.1 Zobraziť službu
 ![27](https://user-images.githubusercontent.com/36454856/55595759-996e1880-5745-11e9-9f1b-5099fbe32b1b.jpg)
+
+2 Prihlásenie poskytovateľa
 ![28](https://user-images.githubusercontent.com/36454856/55595760-996e1880-5745-11e9-8abc-ed4f61aa16b2.jpg)
+
+2.1 Menu - poskytovateľ
 ![29](https://user-images.githubusercontent.com/36454856/55595761-996e1880-5745-11e9-9d00-a5ad87408071.jpg)
+
+2.1.1 Vložiť záznam o poskytnutej službe
 ![30](https://user-images.githubusercontent.com/36454856/55595762-996e1880-5745-11e9-8184-bc967593b2c0.jpg)
+
+2.1.3 Zobrazenie poskytnutých služieb
 ![31](https://user-images.githubusercontent.com/36454856/55595763-996e1880-5745-11e9-84ba-b6708d19e023.jpg)
+
+2.1.2 Týždenný výkaz poskytovateľa
 ![32](https://user-images.githubusercontent.com/36454856/55595764-996e1880-5745-11e9-9c5f-69f437ef93d4.jpg)
+
+3 Prihlásenie manažéra
 ![33](https://user-images.githubusercontent.com/36454856/55595765-9a06af00-5745-11e9-84e4-80e760f330c8.jpg)
+
+3.1 Menu - manažér
 ![34](https://user-images.githubusercontent.com/36454856/55595766-9a06af00-5745-11e9-9cf7-de7cf1689966.jpg)
+
+Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihláseného operátora, pretože manažér dedí od operátora funkcie.
+
+3.1.4 Týždenný výkaz platieb
 ![35](https://user-images.githubusercontent.com/36454856/55595768-9a06af00-5745-11e9-8905-b51d03ecb060.jpg)
+
+3.1.5.1 Týždenný výkaz poskytovateľa
 ![36](https://user-images.githubusercontent.com/36454856/55595769-9a06af00-5745-11e9-83ad-e9a116b05335.jpg)
+
+3.1.6 Týždenný výkaz člena - výber
 ![37](https://user-images.githubusercontent.com/36454856/55595770-9a9f4580-5745-11e9-8780-21921c2274b5.jpg)
+
+3.1.6.1 Týždenný výkaz člena
 ![38](https://user-images.githubusercontent.com/36454856/55595771-9a9f4580-5745-11e9-882c-36dd70e66d90.jpg)
 

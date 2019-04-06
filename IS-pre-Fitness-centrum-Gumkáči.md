@@ -280,7 +280,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![tyzdenne_vykazy_clena](https://user-images.githubusercontent.com/36454856/55596940-8eb68200-574b-11e9-958b-675c252eaeb5.jpg)
 
 ## 2.2 Funkčný aplikačný model
-![funkcny-1](https://user-images.githubusercontent.com/36454856/55672380-9fc1d900-589a-11e9-99e2-3500b9542d72.jpg)
+![funkcny-1](https://user-images.githubusercontent.com/36454856/55672633-8c643d00-589d-11e9-91bd-c87ecd7e2e90.jpg)
 
 ## 2.3 Stavové diagramy objektov aplikácie
 ### 2.3.1 Administrácia členov

@@ -235,7 +235,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ![objektovy-1](https://user-images.githubusercontent.com/36454856/55668934-f31f3180-5870-11e9-956b-e6a210652757.jpg)
 
 ## 1.6 Analytický model tried
-![diagram tried nerozsireny-1](https://user-images.githubusercontent.com/36454856/55668932-f31f3180-5870-11e9-970c-d4bbdca42799.jpg)
+![diagram tried nerozsireny-1](https://user-images.githubusercontent.com/36454856/55674947-9301ad00-58bb-11e9-9696-289dd622e46e.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy
 ### 1.7.1 Administrácia člena

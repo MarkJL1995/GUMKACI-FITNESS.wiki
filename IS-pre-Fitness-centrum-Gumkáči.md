@@ -301,7 +301,9 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 2.3.7 Týždenný výkaz člena
 ![týždenný-výkaz-člena](https://user-images.githubusercontent.com/36454856/55640638-5905ad80-57cc-11e9-9660-d46acf9ce8fe.jpg)
 
-## 2.4 Návrh používateľského rozhrania
+## 2.4 Návrh používateľského rozhrania/Navigácia aplikáciou
+
+Navigácia aplikáciou je prostredníctvom šípiek, ktoré odkazujú na možnú nasledujúcu obrazovku.
 
 ### 0. Menu
 ![01](https://user-images.githubusercontent.com/36454856/55595731-95da9180-5745-11e9-90ff-c9eacd5bf65e.jpg)

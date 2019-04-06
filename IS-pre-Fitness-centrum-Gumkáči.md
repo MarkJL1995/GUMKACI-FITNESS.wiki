@@ -279,6 +279,9 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 2.1.7 Týždenný výkaz člena
 ![tyzdenne_vykazy_clena](https://user-images.githubusercontent.com/36454856/55596940-8eb68200-574b-11e9-958b-675c252eaeb5.jpg)
 
+## 2.2 Funkčný aplikačný model
+![funkcny-1](https://user-images.githubusercontent.com/36454856/55672380-9fc1d900-589a-11e9-99e2-3500b9542d72.jpg)
+
 ## 2.3 Stavové diagramy objektov aplikácie
 ### 2.3.1 Administrácia členov
 ![adm_člena_stavový](https://user-images.githubusercontent.com/36454856/55640633-586d1700-57cc-11e9-953e-7359989a5560.jpg)
@@ -429,4 +432,6 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 
 ## 2.7 Návrh architektúry
 ### 2.7.1 Deployment diagram
-![56275882_580188395833996_419107414164373504_n](https://user-images.githubusercontent.com/36454856/55596720-49de1b80-574a-11e9-8064-88d734e6b78f.png)
+![deployment-1](https://user-images.githubusercontent.com/36454856/55672379-9fc1d900-589a-11e9-80c4-325c21dabaf6.jpg)
+
+### 2.7.2 Komponent diagram

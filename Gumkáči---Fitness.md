@@ -14,6 +14,7 @@ Náš tím je zložený zo štyroch členov, kde každý jednotlivý člen má v
 
 Komunikácia medzi členmi prebieha prostredníctvom sociálnej siete Facebook, kde bol zriadený skupinový chat, prostredníctvom ktorého sa posielajú správy alebo prijímajú hovory. Tím sa pravidelne stretáva a prostredníctvom brainstormingu sa tvoria nové nápady a riešia problémy.
 
+# 1. miľník
 ## 1.1 Úvod k špecifikácií funkcií IS
 
 Dokument opisuje základnú špecifikáciu informačného systému určeného pre fiktívne fitness centrum **Gumkáči**. V dokumente charakterizujeme význam, prečo je vhodné vytvoriť takýto IS, akým spôsobom bude celý produkt fungovať a aké funkcie v ňom budú implementované. Opis zahŕňa aj charakteristiku používateľov, ktorým má IS slúžiť, a ich špecifické požiadavky.
@@ -255,6 +256,7 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 ### 1.7.6 Týždenné výkazy pre manažéra
 ![manažér_vykazy_github_final](https://user-images.githubusercontent.com/36454856/54077534-18447280-42ba-11e9-9d31-5bb73ac9b469.jpg)
 
+# 2. miľník
 ## 2.1 Activity diagram
 ### 2.1.1 Administrácia členov
 ![administraciaclenov](https://user-images.githubusercontent.com/36454856/55596936-8eb68200-574b-11e9-999e-17fa92af99b3.jpg)

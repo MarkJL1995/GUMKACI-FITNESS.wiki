@@ -422,7 +422,7 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 ![38](https://user-images.githubusercontent.com/36454856/55595771-9a9f4580-5745-11e9-882c-36dd70e66d90.jpg)
 
 ## 2.5 Aplikačný objektový model
-![diagram tried rozsireny1-1](https://user-images.githubusercontent.com/36454856/55668933-f31f3180-5870-11e9-906b-f3885f996d01.jpg)
+![diagram tried rozsireny2-1](https://user-images.githubusercontent.com/36454856/55669328-2e702f00-5876-11e9-8159-e445279174d4.jpg)
 
 ## 2.6 Viacvrstvový class diagram
 ![diagram package-1](https://user-images.githubusercontent.com/36454856/55668931-f31f3180-5870-11e9-99d1-55216041fb23.jpg)

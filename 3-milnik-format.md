@@ -1,36 +1,37 @@
-Používateľská príručka
+# 3 Miľník
+## 3.5 Používateľská príručka
 V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.
-1.	Úvodná obrazovka
+### 3.5.1 Úvodná obrazovka
 Pri zapnutí aplikácie sa zobrazí úvodná obrazovka, v ktorej daný používateľ označí, akým typom užívateľa je, teda či je poskytovateľ, manažér alebo operátor(viď obrázok 1). Každý typ užívateľa má v systéme odlišné práva.
 ![01](https://user-images.githubusercontent.com/36454856/57180353-37115080-6e88-11e9-8b72-3549b7bd5802.JPG)
-obrázok 1 (úvodná obrazovka)
+_obrázok 1 - úvodná obrazovka_
 
-2.	Prihlásenie
+### 3.5.2 Prihlásenie
 Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID. Každého poskytovateľa do systému pridáva operátor.
 ![02](https://user-images.githubusercontent.com/36454856/57180354-37a9e700-6e88-11e9-976f-32269a19c546.JPG)
-obrázok 2 (login)
+_obrázok 2 - login_
 
-3.	Poskytovateľ
-a)	Úvodná obrazovka poskytovateľa
+### 3.5.3 Poskytovateľ
+* Úvodná obrazovka poskytovateľa
 Používateľ prihlásený ako poskytovateľ má v systéme práva na pridávanie poskytnutých služieb, ktoré poskytol členom fitness centra, a na zobrazovanie svojich týždenných výkazov tj. zoznamu služieb, ktoré poskytol jednotlivým členom v uplynulom týždni, a aká suma by mu za ne mala byť vyplatená.
 ![03](https://user-images.githubusercontent.com/36454856/57180355-37a9e700-6e88-11e9-89fd-941608406971.JPG)
-obrázok 3 (úvodná obrazovka poskytovateľ)
+_obrázok 3 - úvodná obrazovka poskytovateľ_
 
-b)	Vložiť záznam o poskytnutej službe
+* Vložiť záznam o poskytnutej službe
 Táto funkcionalita je najdôležitejšou funkcionalitou systému. Poskytovateľovi sa po zvolení možnosti „Vložiť záznam o poskytnutej službe“ zobrazí formulár pre pridanie poskytnutej služby, v ktorom musí vyplniť všetky povinné polia (obrázok 4). Po úspešnom vyplnení potrebných polí je záznam o poskytnutej službe pridaný do databázy poskytnutých služieb, o čom je užívateľ oboznámený.
 ![04](https://user-images.githubusercontent.com/36454856/57180356-37a9e700-6e88-11e9-87f8-6106bde27a8b.JPG)
-obrázok 4 (Pridanie poskytnutej služby)
+_obrázok 4 - pridanie poskytnutej služby_
 
-c)	Zobrazenie týždenného výkazu
-Pri zvolení možnosti zobrazenie týždenného výkazu v úvodnej obrazovke poskytovateľa sa poskytovateľovi zobrazí týždenný výkaz jeho poskytnutých služieb (obrázok 5), ktoré vykonal v uplynulom týždni, ktorým členom tieto služby poskytol, v ktorý deň, a podobne.
+* Vyžiadanie týždenného výkazu
+Pri zvolení možnosti vyžiadať týždenný výkaz v úvodnej obrazovke poskytovateľa sa poskytovateľovi zobrazí týždenný výkaz jeho poskytnutých služieb (obrázok 5), ktoré vykonal v uplynulom týždni, ktorým členom tieto služby poskytol, v ktorý deň, a podobne.
 ![05](https://user-images.githubusercontent.com/36454856/57180358-37a9e700-6e88-11e9-9fec-47e49dc825cf.JPG)
-obrázok 5 (týždenný výkaz poskytovateľa)
+_obrázok 5 - týždenný výkaz poskytovateľa_
 
-4.	Operátor
-a)	Úvodná obrazovka operátora
+### 3.5.4 Operátor
+* Úvodná obrazovka operátora
 Operátor môže v systéme administrovať (pridávať, upravovať a zobrazovať) údaje o poskytovateľoch, členoch, a službách. Po úspešnom prihlásení sa mu zobrazí obrazovka (obrázok 6), v ktorej si môže vybrať, s akým typom údajov chce pracovať. Hneď v úvode je nutné povedať, že všetky autorizácie, ktoré má v systéme operátor, má aj manažér.
 ![06](https://user-images.githubusercontent.com/36454856/57180484-30370d80-6e89-11e9-8419-ea5cfa0352ca.JPG)
-obrázok 6 (úvodná obrazovka operátora)
+_obrázok 6 - úvodná obrazovka operátora_
 
 b)	Administrácia členov, poskytovateľov, služieb
 Po kliknutí na jednu z administrácií sa mu zobrazia možnosti, či chce údaje databázy zobraziť, upraviť alebo pridať nový záznam. Ilustráciu pre administráciu služieb možno vidieť na obrázku 7. Táto obrazovka však vyzerá rovnako aj pri administrácií poskytovateľov. Pri administrácií členov je naviac možnosť upraviť členstvo, ktorú ešte spomenieme neskôr.

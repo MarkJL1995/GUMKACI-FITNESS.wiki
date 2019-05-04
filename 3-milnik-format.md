@@ -2,13 +2,9 @@
 
 
 ## 3.1 Popis softvérovej a hardvérovej architektúry systému
-* _**Komponent diagram**_ - znázorňuje softvérové rozdelenie aplikácie. V našej webovej aplikácií sa z užívateľského rozhrania užívatelia pripájajú na funkcie, ku ktorým majú definovaný prístup. Poskytovateľ zo svojho rozhrania môže pridávať poskytnutú službu a zobraziť si svoj týždenný výkaz. Operátor môže prostredníctvom svojho užívateľského rozhrania vykonávať operácie s členmi, poskytovateľmi a službami. Prístup k týmto funkciám dedí manažér, ktorý si môže zároveň zobrazovať súhrnný, poskytovateľský či členský report. 
-
+* _**Komponent diagram**_ - znázorňuje softvérové rozdelenie aplikácie. V našej webovej aplikácií užívatelia využívajú funkcie, ku ktorým majú oprávnený prístup. Poskytovateľ zo svojho rozhrania môže pridávať poskytnutú službu a zobraziť si svoj týždenný výkaz. Operátor môže prostredníctvom svojho užívateľského rozhrania vykonávať operácie s členmi, poskytovateľmi a službami. Prístup k týmto funkciám dedí manažér, ktorý si môže zároveň zobrazovať súhrnný, poskytovateľský či členský výkaz.
 
 * _**Deployment diagram**_ - znázorňuje fyzické rozdelenie aplikácie. Keďže ide o webovú aplikáciu, klient sa pripája cez webový prehliadač na vlastnom zariadení a cez internet má prístup k aplikácií ktorá beží na serveri. V skutočnej verzii našej aplikácie nedošlo k žiadnym zmenám v pôvodnom návrhu architektúry, keďže tento diagram popisuje skutočný hardvérový stav. Device užívateľ predstavuje zariadenie používateľa (počítač, tablet, mobil). V podstate, to predstavuje akékoľvek zariadenie, ktoré umožňuje otvoriť webový prehliadač a podporuje HTML 5. Device webový server predstavuje fyzické umiestnenie webovej aplikácie, ku ktorej pristupujeme pomocou protokolu http. Aplikácia potrebuje komunikovať so databázovým serverom. V našom prípade ako úložisko dát využívame databázový systém MySQL, ktorý je umiestnený na externom serveri.
-
-
-
 
 ## 3.5 Používateľská príručka k fungujúcej aplikácii
 V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.

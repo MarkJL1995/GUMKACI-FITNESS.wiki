@@ -15,6 +15,9 @@ Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, 
 ### 3.3.2 Zmena V/V
 Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
 
+## 3.4 Testovacie scenáre
+
+
 ## 3.5 Používateľská príručka k fungujúcej aplikácii
 V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.
 

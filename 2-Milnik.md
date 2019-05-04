@@ -432,7 +432,7 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 
 ## 2.7 Návrh architektúry
 ### 2.7.1 Deployment diagram
-![deployment-1](https://user-images.githubusercontent.com/36454856/55672379-9fc1d900-589a-11e9-80c4-325c21dabaf6.jpg)
+![deployment diagram](https://user-images.githubusercontent.com/36454856/57181572-e7398600-6e95-11e9-8e9b-1deb45a5f341.jpg)
 
 ### 2.7.2 Komponent diagram
 ![komponent-1](https://user-images.githubusercontent.com/36454856/55674692-38b31d00-58b8-11e9-9fb0-23a41d28435c.jpg)

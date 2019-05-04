@@ -5,8 +5,8 @@
 
 * _**Deployment diagram (hardvér)**_ - znázorňuje fyzické rozdelenie aplikácie. Keďže ide o webovú aplikáciu, klient sa pripája cez webový prehliadač na vlastnom zariadení a cez internet má prístup k aplikácií ktorá beží na serveri. V skutočnej verzii našej aplikácie nedošlo k žiadnym zmenám v pôvodnom návrhu architektúry, keďže tento diagram popisuje skutočný hardvérový stav. Device užívateľ predstavuje zariadenie používateľa (počítač, tablet, mobil). V podstate, to predstavuje akékoľvek zariadenie, ktoré umožňuje otvoriť webový prehliadač a podporuje HTML 5. Device webový server predstavuje fyzické umiestnenie webovej aplikácie, ku ktorej pristupujeme pomocou protokolu http. Aplikácia potrebuje komunikovať so databázovým serverom. V našom prípade ako úložisko dát využívame databázový systém MySQL, ktorý je umiestnený na externom serveri.
 
-## 3.2 Doplnenie funkčného modelu - popis algoritmov metód prostredníctvom Activity Diagramov
-Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, ktoré popisujú algoritmy metód sú uvedené v bude 2.1. Bolo by teda nepraktické uvádzať rovnaké diagramy dvakrát.
+## 3.2 Funkčný model - popis algoritmov metód prostredníctvom Activity Diagramov
+Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, ktoré popisujú algoritmy metód sú uvedené v bude 2.1.
 
 ## 3.3 Fyzický model DB,  Zmena V/V
 ### 3.3.1 Fyzický model DB

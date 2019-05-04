@@ -6,22 +6,22 @@
 
 * _**Deployment diagram (hardvér)**_ - znázorňuje fyzické rozdelenie aplikácie. Keďže ide o webovú aplikáciu, klient sa pripája cez webový prehliadač na vlastnom zariadení a cez internet má prístup k aplikácií ktorá beží na serveri. V skutočnej verzii našej aplikácie nedošlo k žiadnym zmenám v pôvodnom návrhu architektúry, keďže tento diagram popisuje skutočný hardvérový stav. Device užívateľ predstavuje zariadenie používateľa (počítač, tablet, mobil). V podstate, to predstavuje akékoľvek zariadenie, ktoré umožňuje otvoriť webový prehliadač a podporuje HTML 5. Device webový server predstavuje fyzické umiestnenie webovej aplikácie, ku ktorej pristupujeme pomocou protokolu http. Aplikácia potrebuje komunikovať so databázovým serverom. V našom prípade ako úložisko dát využívame databázový systém MySQL, ktorý je umiestnený na externom serveri.
 
-## 3.5 Používateľská príručka k fungujúcej aplikácii
+## 3.4 Používateľská príručka k fungujúcej aplikácii
 V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.
 
-### 3.5.1 Úvodná obrazovka
+### 3.4.1 Úvodná obrazovka
 Pri zapnutí aplikácie sa zobrazí úvodná obrazovka, v ktorej daný používateľ označí, akým typom užívateľa je, teda či je poskytovateľ, manažér alebo operátor (viď obrázok 1). Každý typ užívateľa má v systéme odlišné práva.
 
 ![01](https://user-images.githubusercontent.com/36454856/57180353-37115080-6e88-11e9-8b72-3549b7bd5802.JPG)
 _obrázok 1 - úvodná obrazovka_
 
-### 3.5.2 Prihlásenie
+### 3.4.2 Prihlásenie
 Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili (obrázok 2) pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID. Každého poskytovateľa do systému pridáva operátor.
 
 ![02](https://user-images.githubusercontent.com/36454856/57180354-37a9e700-6e88-11e9-976f-32269a19c546.JPG)
 _obrázok 2 - login_
 
-### 3.5.3 Poskytovateľ
+### 3.4.3 Poskytovateľ
 * _**Úvodná obrazovka poskytovateľa**_ - používateľ prihlásený ako poskytovateľ má v systéme práva na pridávanie poskytnutých služieb, ktoré poskytol členom fitness centra, a na zobrazovanie svojich týždenných výkazov tj. zoznamu služieb, ktoré poskytol jednotlivým členom v uplynulom týždni, a aká suma by mu za ne mala byť vyplatená (obrázok 3).
 
 ![03](https://user-images.githubusercontent.com/36454856/57180355-37a9e700-6e88-11e9-89fd-941608406971.JPG)
@@ -37,7 +37,7 @@ _obrázok 4 - pridanie poskytnutej služby_
 ![05](https://user-images.githubusercontent.com/36454856/57180358-37a9e700-6e88-11e9-9fec-47e49dc825cf.JPG)
 _obrázok 5 - týždenný výkaz poskytovateľa_
 
-### 3.5.4 Operátor
+### 3.4.4 Operátor
 * _**Úvodná obrazovka operátora**_ - operátor môže v systéme administrovať (pridávať, upravovať a zobrazovať) údaje o poskytovateľoch, členoch, a službách. Po úspešnom prihlásení sa mu zobrazí obrazovka (obrázok 6), v ktorej si môže vybrať, s akým typom údajov chce pracovať. Hneď v úvode je nutné povedať, že všetky autorizácie, ktoré má v systéme operátor, má aj manažér.
 
 ![06](https://user-images.githubusercontent.com/36454856/57180484-30370d80-6e89-11e9-8419-ea5cfa0352ca.JPG)
@@ -75,7 +75,7 @@ _obrázok 13 - aktualizovať členstvo – výber platnosti_
 ![14](https://user-images.githubusercontent.com/36454856/57180680-67a6b980-6e8b-11e9-81b6-b2ea3dfc2f17.JPG)
 _obrázok 14 - aktualizovať členstvo – zobrazenie členov_
 
-### 3.5.5 Manažér
+### 3.4.5 Manažér
 * _**Úvodná obrazovka manažér**_ - ako už bolo spomenuté, manažér má v systéme všetky autorizácie, ktoré má aj operátor. To znamená, že celá príručka pre operátora je vhodná aj pre manažéra. Okrem týchto práv však má prihlásený manažér na svojej úvodnej obrazovke aj iné možnosti a to Zobraziť výkaz poskytovateľa, Zobraziť výkaz člena, a Zobraziť týždenný výkaz platieb (obrázok 15).
 
 ![15](https://user-images.githubusercontent.com/36454856/57180955-27950600-6e8e-11e9-9658-04dbc4b704e0.JPG)

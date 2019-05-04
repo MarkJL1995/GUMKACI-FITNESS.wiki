@@ -16,10 +16,29 @@ Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, 
 Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
 
 ## 3.4 Testovacie scenáre
+### 3.4.1 Testovací scenár - administrácia člena
+![scenare-1](https://user-images.githubusercontent.com/36454856/57182533-63d16200-6ea0-11e9-9203-02347c6383d8.jpg)
 
+### 3.4.2 Testovací scenár - administrácia poskytovateľa
+![scenare-2](https://user-images.githubusercontent.com/36454856/57182534-63d16200-6ea0-11e9-8a9c-199673d5739e.jpg)
 
+### 3.4.3 Testovací scenár - administrácia služieb
+![scenare-3](https://user-images.githubusercontent.com/36454856/57182535-63d16200-6ea0-11e9-9654-4ec8575e76d7.jpg)
 
+### 3.4.4 Testovací scenár - Vložiť záznam o poskytnutej službe
+![scenare-4](https://user-images.githubusercontent.com/36454856/57182536-63d16200-6ea0-11e9-8386-b68a6d972649.jpg)
 
+### 3.4.5 Testovací scenár - Vytvoriť týždenné výkazy
+![scenare-5](https://user-images.githubusercontent.com/36454856/57182537-6469f880-6ea0-11e9-8664-640b51898ec3.jpg)
+
+### 3.4.6 Testovací scenár - Týždenný výkaz platieb
+![scenare-6](https://user-images.githubusercontent.com/36454856/57182538-6469f880-6ea0-11e9-8621-2411c553c709.jpg)
+
+### 3.4.7 Testovací scenár - Týždenný výkaz poskytovateľa
+![scenare-7](https://user-images.githubusercontent.com/36454856/57182539-6469f880-6ea0-11e9-8252-c4e5c310984f.jpg)
+
+### 3.4.8 Testovací scenár - Týždenný výkaz člena
+![scenare-8](https://user-images.githubusercontent.com/36454856/57182540-6469f880-6ea0-11e9-8dec-2881242708ad.jpg)
 
 ## 3.5 Používateľská príručka k fungujúcej aplikácii
 V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.

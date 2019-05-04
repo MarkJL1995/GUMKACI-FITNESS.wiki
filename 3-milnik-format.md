@@ -127,3 +127,9 @@ _obrázok 17 - výkaz poskytovateľa/člena_
 
 ![18](https://user-images.githubusercontent.com/36454856/57180958-282d9c80-6e8e-11e9-9ee1-764ed9aa26a9.JPG)
 _obrázok 18 - týždenný výkaz platieb_
+
+## 3.6 Implementácia - tvorba webu
+### 3.6.1 Tvorba webovej aplikácie
+Webová aplikácia bola 
+### 3.6.2 Popis vybraného kódu aplikácie
+### 3.6.3 Fragmenty kódu implementujúce základné správanie

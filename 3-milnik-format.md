@@ -13,7 +13,7 @@ Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, 
 ![fyzicky_model_3milnik-fitness](https://user-images.githubusercontent.com/36454856/57182060-5cf42080-6e9b-11e9-8052-ffb5a36ba264.jpg)
 
 ### 3.3.2 Zmena V/V
-Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
+Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla/kódu a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
 
 ## 3.4 Testovacie scenáre
 ### 3.4.1 Testovací scenár - administrácia člena

@@ -130,6 +130,12 @@ _obrázok 18 - týždenný výkaz platieb_
 
 ## 3.6 Implementácia - tvorba webu
 ### 3.6.1 Tvorba webovej aplikácie
-Webová aplikácia bola 
+Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
+* značkovací jazyk HTML;
+* štýlový jazyk CSS;
+* skriptovací jazyk PHP;
+* dopytovací jazyk SQL;
+* skriptovací jazyk JavaScript.
+
 ### 3.6.2 Popis vybraného kódu aplikácie
 ### 3.6.3 Fragmenty kódu implementujúce základné správanie

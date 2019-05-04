@@ -1,1 +1,80 @@
-skuska
+Používateľská príručka
+V používateľskej príručke poukážeme na funkcionality systému pre každý typ užívateľa, ktorý môže so systémom pracovať. Používateľská príručka slúži ako prehľadný návod pre jednotlivých používateľov, vďaka ktorému vykonajú potrebné činnosti v aplikácií.
+1.	Úvodná obrazovka
+Pri zapnutí aplikácie sa zobrazí úvodná obrazovka, v ktorej daný používateľ označí, akým typom užívateľa je, teda či je poskytovateľ, manažér alebo operátor(viď obrázok 1). Každý typ užívateľa má v systéme odlišné práva.
+![01](https://user-images.githubusercontent.com/36454856/57180353-37115080-6e88-11e9-8b72-3549b7bd5802.JPG)
+obrázok 1 (úvodná obrazovka)
+
+2.	Prihlásenie
+Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID. Každého poskytovateľa do systému pridáva operátor.
+![02](https://user-images.githubusercontent.com/36454856/57180354-37a9e700-6e88-11e9-976f-32269a19c546.JPG)
+obrázok 2 (login)
+
+3.	Poskytovateľ
+a)	Úvodná obrazovka poskytovateľa
+Používateľ prihlásený ako poskytovateľ má v systéme práva na pridávanie poskytnutých služieb, ktoré poskytol členom fitness centra, a na zobrazovanie svojich týždenných výkazov tj. zoznamu služieb, ktoré poskytol jednotlivým členom v uplynulom týždni, a aká suma by mu za ne mala byť vyplatená.
+![03](https://user-images.githubusercontent.com/36454856/57180355-37a9e700-6e88-11e9-89fd-941608406971.JPG)
+obrázok 3 (úvodná obrazovka poskytovateľ)
+
+b)	Vložiť záznam o poskytnutej službe
+Táto funkcionalita je najdôležitejšou funkcionalitou systému. Poskytovateľovi sa po zvolení možnosti „Vložiť záznam o poskytnutej službe“ zobrazí formulár pre pridanie poskytnutej služby, v ktorom musí vyplniť všetky povinné polia (obrázok 4). Po úspešnom vyplnení potrebných polí je záznam o poskytnutej službe pridaný do databázy poskytnutých služieb, o čom je užívateľ oboznámený.
+![04](https://user-images.githubusercontent.com/36454856/57180356-37a9e700-6e88-11e9-87f8-6106bde27a8b.JPG)
+obrázok 4 (Pridanie poskytnutej služby)
+
+c)	Zobrazenie týždenného výkazu
+Pri zvolení možnosti zobrazenie týždenného výkazu v úvodnej obrazovke poskytovateľa sa poskytovateľovi zobrazí týždenný výkaz jeho poskytnutých služieb (obrázok 5), ktoré vykonal v uplynulom týždni, ktorým členom tieto služby poskytol, v ktorý deň, a podobne.
+![05](https://user-images.githubusercontent.com/36454856/57180358-37a9e700-6e88-11e9-9fec-47e49dc825cf.JPG)
+obrázok 5 (týždenný výkaz poskytovateľa)
+
+4.	Operátor
+a)	Úvodná obrazovka operátora
+Operátor môže v systéme administrovať (pridávať, upravovať a zobrazovať) údaje o poskytovateľoch, členoch, a službách. Po úspešnom prihlásení sa mu zobrazí obrazovka (obrázok 6), v ktorej si môže vybrať, s akým typom údajov chce pracovať. Hneď v úvode je nutné povedať, že všetky autorizácie, ktoré má v systéme operátor, má aj manažér.
+![06](https://user-images.githubusercontent.com/36454856/57180484-30370d80-6e89-11e9-8419-ea5cfa0352ca.JPG)
+obrázok 6 (úvodná obrazovka operátora)
+
+b)	Administrácia členov, poskytovateľov, služieb
+Po kliknutí na jednu z administrácií sa mu zobrazia možnosti, či chce údaje databázy zobraziť, upraviť alebo pridať nový záznam. Ilustráciu pre administráciu služieb možno vidieť na obrázku 7. Táto obrazovka však vyzerá rovnako aj pri administrácií poskytovateľov. Pri administrácií členov je naviac možnosť upraviť členstvo, ktorú ešte spomenieme neskôr.
+![07](https://user-images.githubusercontent.com/36454856/57180485-30370d80-6e89-11e9-9572-5ebfb49fead6.JPG)
+obrázok 7 (administrácia služieb)
+
+c)	Pridanie členov, poskytovateľov, služieb
+Pri zvolení Pridať službu (člena, poskytovateľa) sa operátorovi zobrazí formulár pre pridanie, v ktorom musí vyplniť všetky povinné polia (obrázok 8). Po úspešnom vyplnení potrebných polí je záznam pridaný do databázy, o čom je užívateľ oboznámený. Následne sa zobrazí obrazovka s celou databázou, do ktorej bol záznam pridaný.
+![08](https://user-images.githubusercontent.com/36454856/57180487-30cfa400-6e89-11e9-822a-20de0a006ec6.JPG)
+obrázok 8 (pridanie služby)
+
+d)	Upraviť, zobraziť členov, poskytovateľov, služby
+Po zvolení možnosti Upraviť službu (člena, poskytovateľa) sa operátorovi zobrazí obrazovka s drop-down listom (rozbaľovacím listom), z ktorého si operátor vyberie službu (člena, poskytovateľa), ktorú chce upraviť (obrázok 9). Po vybratí konkrétneho objektu, ktorý chce operátor zmeniť, sa mu zobrazí formulár s jeho aktuálnymi údajmi, ktoré operátor podľa potreby zmení (obrázok 10). Po úspešnom vyplnení potrebných polí je upravený záznam pridaný do databázy, o čom je užívateľ opäť oboznámený. Následne sa zobrazí obrazovka s celou databázou, do ktorej bol záznam pridaný. Pri zvolení možnosti Zobraziť ide o obdobný postup, operátorovi sa zobrazí rozbaľovací list, kde si vyberie, ktoré údaje chce zobraziť, a vybraný údaj sa mu zobrazí na obrazovke (obrázok 11).
+![09](https://user-images.githubusercontent.com/36454856/57180488-30cfa400-6e89-11e9-824b-5a04fa097140.JPG)
+obrázok 9 (upravenie služby – rozbaľovací list )
+![10](https://user-images.githubusercontent.com/36454856/57180490-30cfa400-6e89-11e9-9310-92e8ec1dcfdf.JPG)
+obrázok 10 ( upravenie služby - formulár)
+![11](https://user-images.githubusercontent.com/36454856/57180650-1dbdd380-6e8b-11e9-811f-91d73a81fc15.JPG)
+obrázok 11 ( zobrazenie služby)
+
+e)	Aktualizácia členstva
+Poslednou funkciou operátora je aktualizácia členstva. Operátor systému po zaplatení poplatku člena a prihlásení sa do systému zvolí možnosť Aktualizovať členstvo. Tu sa mu zobrazí obrazovka s rozbaľovacím listom, ktorý mu ponúka na výber zo všetkých neaktívnych členov (obrázok 12). Operátor si vyberie člena a kliknutím na „Vybrať člena“ vyberie člena, ktorému chce aktualizovať členstvo.  Následne vyberie platnosť členstva a kliknutím na „Aktualizovať členstvo“ má člen aktualizované svoje členstvo (obrázok 13). Po aktualizácií členstva sa zobrazí výpis z databázy členov (obrázok 14).
+![12](https://user-images.githubusercontent.com/36454856/57180651-1dbdd380-6e8b-11e9-8ec9-e1222f27cce4.JPG)
+obrázok 12 (aktualizovať členstvo – rozbaľovací list)
+![13](https://user-images.githubusercontent.com/36454856/57180681-67a6b980-6e8b-11e9-9b0d-22ac67b27d69.JPG)
+obrázok 13 (aktualizovať členstvo – výber platnosti)
+
+![14](https://user-images.githubusercontent.com/36454856/57180680-67a6b980-6e8b-11e9-81b6-b2ea3dfc2f17.JPG)
+obrázok 14 (aktualizovať členstvo – zobrazenie členov)
+
+5.	Manažér
+a)	Úvodná obrazovka manažér
+Ako už bolo spomenuté, manažér má v systéme všetky autorizácie, ktoré má aj operátor. To znamená, že celá príručka pre operátora je vhodná aj pre manažéra. Okrem týchto práv však má prihlásený manažér na svojej úvodnej obrazovke aj iné možnosti a to Zobraziť výkaz poskytovateľa, Zobraziť výkaz člena, a Zobraziť týždenný výkaz platieb (obrázok 15).
+![15](https://user-images.githubusercontent.com/36454856/57180955-27950600-6e8e-11e9-9658-04dbc4b704e0.JPG)
+obrázok 15 (úvodná obrazovka manažér)
+
+b)	Vyžiadať týždenný výkaz poskytovateľa/ člena
+Manažérovi sa po zvolení možnosti „Vyžiadať týždenný výkaz poskytovateľa“ / „Vyžiadať týždenný výkaz člena“ zobrazí rozbaľovací list, v ktorom sú na výber všetci poskytovatelia/členovia (obrázok 16). Z tohto zoznamu si vyberie konkrétneho poskytovateľa/člena, ktorého výkaz si chce pozrieť, a po potvrdení výberu sa mu zobrazí týždenný výkaz daného poskytovateľa/člena (obrázok 17).
+![16](https://user-images.githubusercontent.com/36454856/57180956-27950600-6e8e-11e9-9ddf-96005813e887.JPG)
+obrázok 16 ( výber poskytovateľa/člena )
+![17](https://user-images.githubusercontent.com/36454856/57180957-282d9c80-6e8e-11e9-9b3f-67c703f42883.JPG)
+obrázok 17 ( výkaz poskytovateľa/člena)
+
+c)	Zobrazenie týždenného výkazu platieb
+Po zvolení možnosti „Zobraziť týždenný výkaz platieb“ sa manažérovi zobrazí hlavný výkaz (obrázok 18), ktorý obsahuje záznamy všetkých poskytovateľov, ktorý v danom týždni poskytli nejaké služby, počet poskytnutých služieb a suma, ktorá im má byť vyplatená. V poslednom riadku je celkový počet služieb za všetkých poskytovateľov a celková suma poskytovateľov, ktorá má byť spolu vyplatená.
+![18](https://user-images.githubusercontent.com/36454856/57180958-282d9c80-6e8e-11e9-9ee1-764ed9aa26a9.JPG)
+obrázok 18 (týždenný výkaz platieb)

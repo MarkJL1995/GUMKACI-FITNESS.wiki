@@ -17,29 +17,6 @@ Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri for
 
 ## 3.4 Testovacie scenáre
 
-| ID | Názov |  Prípad použitia| Úroveň splnenia|   
-| --- | --- | --- | --- | 
-| 1| Administrácia člena |  Administrácia člena| Spĺňa|   
-
-| Krok | Akcia |  Očakávaná reakcia| Skutočná reakcia|   
-| --- | --- | --- | --- | 
-| 1. | Vyplnenie a odoslanie formulára pre pridanie člena. | Systém zapíše do databázy nový záznam a zobrazí výpis všetkých členov.| OK | 
-| 2. | Vyplnenie a odoslanie formulára pre pridanie člena s nesprávne vyplnenými údajmi.
-| Systém vypíše užívateľovi chybovú hlášku a znovu zobrazí formulár pre pridanie člena.
-| OK | 
-| 3. | Vyplnenie a odoslanie formulára s upravenými údajmi vybraného člena.
- | Systém zapíše aktualizované údaje do databázy a zobrazí výpis všetkých členov.
-| OK | 
-| 4.| Vyplnenie a odoslanie formulára s upravenými údajmi vybraného člena s nesprávne vyplnenými údajmi. 
-| Systém vypíše užívateľovi chybovú hlášku a znovu zobrazí formulár s údajmi vybraného člena.
-| OK | 
-| 5.| Užívateľ si z ponuky vyberie člena, ktorého chce zobraziť.
-| Systém zobrazí užívateľovi výpis podrobností vybraného člena.
-| OK | 
-| 6.| Užívateľ zmení členstvo na platné a potvrdí odoslanie formulára.
- | Systém uloží zmeny do databázy členov a zobrazí výpis všetkých členov.
-| OK | 
-
 
 
 

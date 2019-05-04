@@ -4,7 +4,7 @@ V používateľskej príručke poukážeme na funkcionality systému pre každý
 ### 3.5.1 Úvodná obrazovka
 Pri zapnutí aplikácie sa zobrazí úvodná obrazovka, v ktorej daný používateľ označí, akým typom užívateľa je, teda či je poskytovateľ, manažér alebo operátor(viď obrázok 1). Každý typ užívateľa má v systéme odlišné práva.
 ![01](https://user-images.githubusercontent.com/36454856/57180353-37115080-6e88-11e9-8b72-3549b7bd5802.JPG)
-_obrázok 1 - úvodná obrazovka_
+                                _obrázok 1 - úvodná obrazovka_
 
 ### 3.5.2 Prihlásenie
 Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID. Každého poskytovateľa do systému pridáva operátor.

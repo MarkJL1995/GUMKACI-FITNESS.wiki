@@ -113,7 +113,7 @@ _obrázok 14 - aktualizovať členstvo – zobrazenie členov_
 * _**Úvodná obrazovka manažér**_ - ako už bolo spomenuté, manažér má v systéme všetky autorizácie, ktoré má aj operátor. To znamená, že celá príručka pre operátora je vhodná aj pre manažéra. Okrem týchto práv však má prihlásený manažér na svojej úvodnej obrazovke aj iné možnosti a to Zobraziť výkaz poskytovateľa, Zobraziť výkaz člena, a Zobraziť týždenný výkaz platieb (obrázok 15).
 
 ![15](https://user-images.githubusercontent.com/36454856/57180955-27950600-6e8e-11e9-9658-04dbc4b704e0.JPG)
-_obrázok 15 - úvodná obrazovka manažér
+_obrázok 15 - úvodná obrazovka manažér_
 
 * _**Vyžiadať týždenný výkaz poskytovateľa/ člena**_ - manažérovi sa po zvolení možnosti „Vyžiadať týždenný výkaz poskytovateľa“ / „Vyžiadať týždenný výkaz člena“ zobrazí rozbaľovací list, v ktorom sú na výber všetci poskytovatelia/členovia (obrázok 16). Z tohto zoznamu si vyberie konkrétneho poskytovateľa/člena, ktorého výkaz si chce pozrieť, a po potvrdení výberu sa mu zobrazí týždenný výkaz daného poskytovateľa/člena (obrázok 17).
 

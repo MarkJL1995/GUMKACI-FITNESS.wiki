@@ -20,6 +20,7 @@ Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri for
 | ID | Názov |  Prípad použitia| Úroveň splnenia|   
 | --- | --- | --- | --- | 
 | 1| Administrácia člena |  Administrácia člena| Spĺňa|   
+
 | Krok | Akcia |  Očakávaná reakcia| Skutočná reakcia|   
 | --- | --- | --- | --- | 
 | 1. | Vyplnenie a odoslanie formulára pre pridanie člena. | Systém zapíše do databázy nový záznam a zobrazí výpis všetkých členov.| OK | 

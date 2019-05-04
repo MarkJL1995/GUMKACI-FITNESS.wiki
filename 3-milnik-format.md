@@ -16,6 +16,12 @@ Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, 
 Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
 
 ## 3.4 Testovacie scenáre
+| **ID** | 1 | ** Názov** | Administrácia člena |  
+| --- | --- | --- | --- | 
+| Bc. Marek Jalč | Teamleader | 25 %| 25 %| 
+| Bc. Michal Illés | Člen | 25 %| 25 %| 
+| Bc. Jozef Kilik | Člen | 25 %| 25 %| 
+| Bc. Petra Baxová | Člen | 25 %| 25 %| 
 
 
 ## 3.5 Používateľská príručka k fungujúcej aplikácii

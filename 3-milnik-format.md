@@ -145,8 +145,7 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 ### 3.6.3 Fragmenty kódu implementujúce základné správanie
 #### 3.6.3.1 Login
 #### 3.6.3.2 Výkaz (platieb)
-#### 3.6.3.3 Login
-#### 3.6.3.4 Pridanie
-#### 3.6.3.5 Výber
-#### 3.6.3.6 Úprava
-#### 3.6.3.7 Zobrazenie
+#### 3.6.3.3 Pridanie
+#### 3.6.3.4 Výber
+#### 3.6.3.5 Úprava
+#### 3.6.3.6 Zobrazenie

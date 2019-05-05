@@ -138,4 +138,15 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 * skriptovací jazyk JavaScript.
 
 ### 3.6.2 Popis vybraného kódu aplikácie
+
+#### 3.6.2.1 Vložiť záznam o poskytnutej službe
+#### 3.6.2.2 Aktualizovať členstvo
+
 ### 3.6.3 Fragmenty kódu implementujúce základné správanie
+#### 3.6.3.1 Login
+#### 3.6.3.2 Výkaz (platieb)
+#### 3.6.3.3 Login
+#### 3.6.3.4 Pridanie
+#### 3.6.3.5 Výber
+#### 3.6.3.6 Úprava
+#### 3.6.3.7 Zobrazenie

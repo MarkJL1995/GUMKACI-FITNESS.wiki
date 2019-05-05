@@ -428,7 +428,7 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 ![aplikačný objektový model-1](https://user-images.githubusercontent.com/36454856/57195465-342f6200-6f53-11e9-8164-5ccb51fbfc9a.jpg)
 
 ## 2.6 Viacvrstvový class diagram
-![diagram package-1](https://user-images.githubusercontent.com/36454856/55669372-ab9ba400-5876-11e9-8c11-ae99023ef7c4.jpg)
+![viacvrstvovy-1](https://user-images.githubusercontent.com/36454856/57195519-f121be80-6f53-11e9-8d77-bfe1dffb9d3c.jpg)
 
 ## 2.7 Návrh architektúry
 ### 2.7.1 Deployment diagram

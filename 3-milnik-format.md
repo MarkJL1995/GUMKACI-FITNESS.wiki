@@ -144,6 +144,12 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 
 ### 3.6.3 Fragmenty kódu implementujúce základné správanie
 #### 3.6.3.1 Login
+##### 3.6.3.1.1 prihlasenie_operator.php
+![login-1](https://user-images.githubusercontent.com/36454856/57186660-ae280280-6ee3-11e9-9b95-5fdf44342e92.jpg)
+
+##### 3.6.3.1.2 server_operator.php
+![login-2](https://user-images.githubusercontent.com/36454856/57186661-aec09900-6ee3-11e9-800a-a190c3238ad2.jpg)
+
 #### 3.6.3.2 Výkaz (platieb)
 #### 3.6.3.3 Pridanie
 #### 3.6.3.4 Výber

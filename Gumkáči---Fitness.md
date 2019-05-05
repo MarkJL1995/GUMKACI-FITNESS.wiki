@@ -596,7 +596,7 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 * Príklad poskytovateľa: 
   * meno: 016894258
 
-### 3.6.3 Popis vybraného kódu aplikácie
+### 3.6.3 Popis vybraných kódov aplikácie
 
 #### 3.6.3.1 Aktualizovať členstvo
 ##### 3.6.3.1.1 administracia_clena.php

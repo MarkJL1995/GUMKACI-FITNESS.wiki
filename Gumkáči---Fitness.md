@@ -595,7 +595,6 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).
 * Poskytovateľ: 
   * meno: 016894258
 
-
 ### 3.6.3 Popis vybraného kódu aplikácie
 #### 3.6.3.1 Vložiť záznam o poskytnutej službe
 #### 3.6.3.2 Aktualizovať členstvo

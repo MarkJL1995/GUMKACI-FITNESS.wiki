@@ -598,7 +598,21 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 
 ### 3.6.3 Popis vybraného kódu aplikácie
 #### 3.6.3.1 Vložiť záznam o poskytnutej službe
+
 #### 3.6.3.2 Aktualizovať členstvo
+##### 3.6.3.2.1 administracia_clena.php
+
+##### 3.6.3.2.2 server_administracia_clena.php
+
+##### 3.6.3.2.3 aktualizacia_clenstva_vyber.php
+
+##### 3.6.3.2.4 server_aktualizacia_clenstva_vyber.php
+
+##### 3.6.3.2.5 aktualizacia_clenstva.php
+
+##### 3.6.3.2.6 server_aktualizacia_clenstva.php
+
+
 #### 3.6.2.3 Týždenný výkaz poskytovateľa
 ![tyzdenny vykaz-1](https://user-images.githubusercontent.com/36454856/57193504-1c001880-6f3c-11e9-8a33-0a35d1bde9fb.jpg)
 ![tyzdenny vykaz-2](https://user-images.githubusercontent.com/36454856/57193505-1c001880-6f3c-11e9-9784-60e8d2975947.jpg)

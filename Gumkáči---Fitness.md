@@ -488,7 +488,7 @@ Pri zapnutí aplikácie sa zobrazí úvodná obrazovka, v ktorej daný používa
 _obrázok 1 - úvodná obrazovka_
 
 ### 3.5.2 Prihlásenie
-Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili (obrázok 2) pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID. Každého poskytovateľa do systému pridáva operátor.
+Po uvedení typu používateľa je potrebné pre všetkých používateľov, aby sa prihlásili (obrázok 2) pomocou svojho ID a hesla. Systém tieto údaje okamžite porovná s údajmi v databáze. Pre úplnosť je potrebné povedať, že prístup do systému má len 1 používateľ s právomocami manažéra a 1 s právomocami operátora. Čo sa týka poskytovateľov, do systému sa môže prihlásiť každý poskytovateľ, ktorý zadá správne ID (meno = heslo). Každého poskytovateľa do systému pridáva operátor.
 
 ![02](https://user-images.githubusercontent.com/36454856/57180354-37a9e700-6e88-11e9-976f-32269a19c546.JPG)
 _obrázok 2 - login_

@@ -141,6 +141,7 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 
 #### 3.6.2.1 Vložiť záznam o poskytnutej službe
 #### 3.6.2.2 Aktualizovať členstvo
+#### 3.6.2.3 Týždenný výkaz poskytovateľa
 
 ### 3.6.3 Fragmenty kódu implementujúce základné správanie
 #### 3.6.3.1 Login
@@ -151,6 +152,9 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 ![login-2](https://user-images.githubusercontent.com/36454856/57186661-aec09900-6ee3-11e9-800a-a190c3238ad2.jpg)
 
 #### 3.6.3.2 Výkaz (platieb)
+![vykaz-1](https://user-images.githubusercontent.com/36454856/57186703-4cb46380-6ee4-11e9-844a-c11654d7af37.jpg)
+![vykaz-2](https://user-images.githubusercontent.com/36454856/57186704-4cb46380-6ee4-11e9-8a45-09dc403f7dbd.jpg)
+![vykaz-3](https://user-images.githubusercontent.com/36454856/57186702-4cb46380-6ee4-11e9-96bb-53e9685f7783.jpg)
 #### 3.6.3.3 Pridanie
 #### 3.6.3.4 Výber
 #### 3.6.3.5 Úprava

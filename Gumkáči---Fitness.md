@@ -232,10 +232,10 @@ Podmienkou fungovania softvéru je bezproblémová funkčnosť aj na menej výko
 |Výstupné podmienky:  |Vyžiadaný týždenný výkaz je zobrazený manažérovi|
 
 ## 1.5 Objektový model dómeny
-![objektovy-1](https://user-images.githubusercontent.com/36454856/55668934-f31f3180-5870-11e9-956b-e6a210652757.jpg)
+![objektovy model-1](https://user-images.githubusercontent.com/36454856/57195463-31cd0800-6f53-11e9-8a2f-7210389fa2df.jpg)
 
 ## 1.6 Analytický model tried
-![diagram tried nerozsireny-1](https://user-images.githubusercontent.com/36454856/55674947-9301ad00-58bb-11e9-9696-289dd622e46e.jpg)
+![analyticky model tried-1](https://user-images.githubusercontent.com/36454856/57195464-32fe3500-6f53-11e9-9fe7-595d659f9fcc.jpg)
 
 ## 1.7 Analytické sekvenčné diagramy
 ### 1.7.1 Administrácia člena
@@ -425,7 +425,7 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 ![38](https://user-images.githubusercontent.com/36454856/55595771-9a9f4580-5745-11e9-882c-36dd70e66d90.jpg)
 
 ## 2.5 Aplikačný objektový model
-![diagram tried rozsireny2-1](https://user-images.githubusercontent.com/36454856/55672416-4017fd80-589b-11e9-9ae5-9c0e4188d260.jpg)
+![aplikačný objektový model-1](https://user-images.githubusercontent.com/36454856/57195465-342f6200-6f53-11e9-8164-5ccb51fbfc9a.jpg)
 
 ## 2.6 Viacvrstvový class diagram
 ![diagram package-1](https://user-images.githubusercontent.com/36454856/55669372-ab9ba400-5876-11e9-8c11-ae99023ef7c4.jpg)

@@ -601,6 +601,7 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 
 #### 3.6.3.2 Aktualizovať členstvo
 ##### 3.6.3.2.1 administracia_clena.php
+![administracia_clena php-1](https://user-images.githubusercontent.com/36454856/57193730-d6911a80-6f3e-11e9-98c5-52b0fb341c59.jpg)
 
 ##### 3.6.3.2.2 server_administracia_clena.php
 

@@ -600,6 +600,11 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 #### 3.6.3.1 Vložiť záznam o poskytnutej službe
 #### 3.6.3.2 Aktualizovať členstvo
 #### 3.6.2.3 Týždenný výkaz poskytovateľa
+![tyzdenny vykaz-1](https://user-images.githubusercontent.com/36454856/57193504-1c001880-6f3c-11e9-8a33-0a35d1bde9fb.jpg)
+![tyzdenny vykaz-2](https://user-images.githubusercontent.com/36454856/57193505-1c001880-6f3c-11e9-9784-60e8d2975947.jpg)
+![tyzdenny vykaz-3](https://user-images.githubusercontent.com/36454856/57193506-1c001880-6f3c-11e9-9bb3-17f17ac5caaf.jpg)
+![tyzdenny vykaz-4](https://user-images.githubusercontent.com/36454856/57193507-1c001880-6f3c-11e9-9b2f-e55b439d1ffd.jpg)
+![tyzdenny vykaz-5](https://user-images.githubusercontent.com/36454856/57193508-1c001880-6f3c-11e9-866a-53ea0c9452aa.jpg)
 
 ### 3.6.4 Fragmenty kódu implementujúce základné správanie
 Body 3.6.3.1, 3.6.3.2, 3.6.2.3 taktiež vyjadrujú základné správanie aplikácie.

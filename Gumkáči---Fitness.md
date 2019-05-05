@@ -566,7 +566,8 @@ _obrázok 17 - výkaz poskytovateľa/člena_
 ![18](https://user-images.githubusercontent.com/36454856/57180958-282d9c80-6e8e-11e9-9ee1-764ed9aa26a9.JPG)
 _obrázok 18 - týždenný výkaz platieb_
 
-## 3.6 Implementácia - tvorba webu
+## 3.6 Webová aplikácia
+
 ### 3.6.1 Tvorba webovej aplikácie
 Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 * značkovací jazyk HTML;
@@ -575,50 +576,69 @@ Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
 * dopytovací jazyk SQL;
 * skriptovací jazyk JavaScript.
 
-### 3.6.2 Popis vybraného kódu aplikácie
+Pri tvorbe webovej aplikácie sa použili programy:
+* WAMPSERVER;
+* Notepad++;
 
-#### 3.6.2.1 Vložiť záznam o poskytnutej službe
-#### 3.6.2.2 Aktualizovať členstvo
+Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  
+
+### 3.6.2 Používateľské práva
+
+* Operátor: 
+  * meno: JKilik
+  * heslo: 7jhGXk
+
+* Manažér: 
+  * meno: MJalc
+  * heslo: rV3yu5
+
+* Poskytovateľ: 
+  * meno: 016894258
+
+
+### 3.6.3 Popis vybraného kódu aplikácie
+#### 3.6.3.1 Vložiť záznam o poskytnutej službe
+#### 3.6.3.2 Aktualizovať členstvo
 #### 3.6.2.3 Týždenný výkaz poskytovateľa
 
-### 3.6.3 Fragmenty kódu implementujúce základné správanie
-#### 3.6.3.1 Login
-##### 3.6.3.1.1 prihlasenie_operator.php
+### 3.6.4 Fragmenty kódu implementujúce základné správanie
+#### 3.6.4.1 Login
+##### 3.6.4.1.1 prihlasenie_operator.php
 ![login-1](https://user-images.githubusercontent.com/36454856/57186660-ae280280-6ee3-11e9-9b95-5fdf44342e92.jpg)
 
-##### 3.6.3.1.2 server_operator.php
+##### 3.6.4.1.2 server_operator.php
 ![login-2](https://user-images.githubusercontent.com/36454856/57186661-aec09900-6ee3-11e9-800a-a190c3238ad2.jpg)
 
-#### 3.6.3.2 Výkaz (platieb)
-##### 3.6.3.2.1 tyzdenny_vykaz_platieb.php
+#### 3.6.4.2 Výkaz (platieb)
+##### 3.6.4.2.1 tyzdenny_vykaz_platieb.php
 ![vykaz-1](https://user-images.githubusercontent.com/36454856/57186703-4cb46380-6ee4-11e9-844a-c11654d7af37.jpg)
 ![vykaz-2](https://user-images.githubusercontent.com/36454856/57186704-4cb46380-6ee4-11e9-8a45-09dc403f7dbd.jpg)
 ![vykaz-3](https://user-images.githubusercontent.com/36454856/57186702-4cb46380-6ee4-11e9-96bb-53e9685f7783.jpg)
 
-#### 3.6.3.3 Pridanie
-##### 3.6.3.3.1 pridat_clena.php
+#### 3.6.4.3 Pridanie
+##### 3.6.4.3.1 pridat_clena.php
 ![administracia kod-01](https://user-images.githubusercontent.com/36454856/57186811-137cf300-6ee6-11e9-8fb9-246c089f24f3.jpg)
 
-##### 3.6.3.3.2 server_clen.php
+##### 3.6.4.3.2 server_clen.php
 ![administracia kod-02](https://user-images.githubusercontent.com/36454856/57186812-14158980-6ee6-11e9-86e8-d7e391339bee.jpg)
 ![administracia kod-03](https://user-images.githubusercontent.com/36454856/57186813-14158980-6ee6-11e9-91cd-872ae2cb2c6b.jpg)
 
-#### 3.6.3.4 Výber (úprava)
-##### 3.6.3.4.1 upravit_clena_vyber.php
+#### 3.6.4.4 Výber (úprava)
+##### 3.6.4.4.1 upravit_clena_vyber.php
 ![administracia kod-04](https://user-images.githubusercontent.com/36454856/57186815-14158980-6ee6-11e9-90d7-e15c72520954.jpg)
 
-##### 3.6.3.4.2 server_clen_uprava_vyber.php
+##### 3.6.4.4.2 server_clen_uprava_vyber.php
 ![administracia kod-05](https://user-images.githubusercontent.com/36454856/57186816-14158980-6ee6-11e9-9324-e79f1975c34e.jpg)
 
-#### 3.6.3.5 Úprava
-##### 3.6.3.5.1 uprava_clena.php
+#### 3.6.4.5 Úprava
+##### 3.6.4.5.1 uprava_clena.php
 ![administracia kod-06](https://user-images.githubusercontent.com/36454856/57186817-14158980-6ee6-11e9-8478-df2d2634579e.jpg)
 ![administracia kod-07](https://user-images.githubusercontent.com/36454856/57186818-14ae2000-6ee6-11e9-9a85-0e57b0f10455.jpg)
 
-##### 3.6.3.5.2 server_uprava_clen.php
+##### 3.6.4.5.2 server_uprava_clen.php
 ![administracia kod-08](https://user-images.githubusercontent.com/36454856/57186819-14ae2000-6ee6-11e9-82b0-b58ed7918b50.jpg)
 
-#### 3.6.3.6 Zobrazenie
-##### 3.6.3.5.1 zobraz_clena.php
+#### 3.6.4.6 Zobrazenie
+##### 3.6.4.5.1 zobraz_clena.php
 ![administracia kod-09](https://user-images.githubusercontent.com/36454856/57186820-14ae2000-6ee6-11e9-9adb-ce6899007c54.jpg)
 ![administracia kod-10](https://user-images.githubusercontent.com/36454856/57186821-14ae2000-6ee6-11e9-9dcc-7a290d1b440c.jpg)

@@ -611,6 +611,7 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 ![aktualizacia_clenstva_vyber php-2](https://user-images.githubusercontent.com/36454856/57194172-ea8b4b00-6f43-11e9-8a37-3fbf175e8c0d.jpg)
 
 ##### 3.6.3.1.4 server_aktualizacia_clenstva_vyber.php
+![server_aktualizacia_clenstva_vyber php-1](https://user-images.githubusercontent.com/36454856/57194402-e44a9e00-6f46-11e9-97f2-646e34cfdc88.jpg)
 
 ##### 3.6.3.1.5 aktualizacia_clenstva.php
 

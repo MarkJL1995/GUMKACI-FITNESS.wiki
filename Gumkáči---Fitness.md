@@ -631,6 +631,8 @@ Validácia členov v menu prebehne rovnako ako pri aktualizovaní členstva.
 ![pridat_poskytnutu_sluzbu php-2](https://user-images.githubusercontent.com/36454856/57194919-e0ba1580-6f4c-11e9-8ca0-d0c047f0d9dc.jpg)
 
 ##### 3.6.3.2.2 server_pridat_poskytnutu_sluzbu.php
+![server_pridat_poskytnutu_sluzbu php-1](https://user-images.githubusercontent.com/36454856/57195155-a43be900-6f4f-11e9-8323-c7e232aa8fc9.jpg)
+![server_pridat_poskytnutu_sluzbu php-2](https://user-images.githubusercontent.com/36454856/57195156-a43be900-6f4f-11e9-97d3-d20b1b592c49.jpg)
 
 #### 3.6.3.3 Týždenný výkaz poskytovateľa
 ![tyzdenny vykaz-1](https://user-images.githubusercontent.com/36454856/57193504-1c001880-6f3c-11e9-8a33-0a35d1bde9fb.jpg)

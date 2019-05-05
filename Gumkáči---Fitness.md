@@ -627,6 +627,8 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 Validácia členov v menu prebehne rovnako ako pri aktualizovaní členstva.
 
 ##### 3.6.3.2.1 pridat_poskytnutu_sluzbu.php
+![pridat_poskytnutu_sluzbu php-1](https://user-images.githubusercontent.com/36454856/57194918-e0ba1580-6f4c-11e9-933f-6009f26fa4a4.jpg)
+![pridat_poskytnutu_sluzbu php-2](https://user-images.githubusercontent.com/36454856/57194919-e0ba1580-6f4c-11e9-8ca0-d0c047f0d9dc.jpg)
 
 ##### 3.6.3.2.2 server_pridat_poskytnutu_sluzbu.php
 

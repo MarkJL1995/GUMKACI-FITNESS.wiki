@@ -615,6 +615,10 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 
 ##### 3.6.3.1.5 aktualizacia_clenstva.php
 
+![aktualizacia_clenstva php-1](https://user-images.githubusercontent.com/36454856/57194535-5e2f5700-6f48-11e9-86fa-c4c01a64c787.jpg)
+![aktualizacia_clenstva php-2](https://user-images.githubusercontent.com/36454856/57194536-5e2f5700-6f48-11e9-9d69-b3e85cf55ba8.jpg)
+![aktualizacia_clenstva php-3](https://user-images.githubusercontent.com/36454856/57194537-5e2f5700-6f48-11e9-8656-e8a4ff32641e.jpg)
+
 ##### 3.6.3.1.6 server_aktualizacia_clenstva.php
 
 #### 3.6.3.2 Vložiť záznam o poskytnutej službe

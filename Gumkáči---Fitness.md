@@ -580,7 +580,8 @@ Pri tvorbe webovej aplikácie sa použili programy:
 * WAMPSERVER;
 * Notepad++;
 
-Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  
+Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre prístup na lokálny databázový server a k databáze centra sú nastavené tieto prihlasovacie údaje: 
+![config-1](https://user-images.githubusercontent.com/36454856/57192993-f6244500-6f36-11e9-86e1-30e944ae894f.jpg)
 
 ### 3.6.2 Používateľské práva
 

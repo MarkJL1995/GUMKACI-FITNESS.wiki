@@ -620,6 +620,8 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 ![aktualizacia_clenstva php-3](https://user-images.githubusercontent.com/36454856/57194537-5e2f5700-6f48-11e9-8656-e8a4ff32641e.jpg)
 
 ##### 3.6.3.1.6 server_aktualizacia_clenstva.php
+![server_aktualizacia_clenstva php-1](https://user-images.githubusercontent.com/36454856/57194722-5375c180-6f4a-11e9-8f84-d38cdb87dfc9.jpg)
+![server_aktualizacia_clenstva php-2](https://user-images.githubusercontent.com/36454856/57194723-5375c180-6f4a-11e9-80fa-410182420f4c.jpg)
 
 #### 3.6.3.2 Vložiť záznam o poskytnutej službe
 Validácia členov v menu prebehne rovnako ako pri aktualizovaní členstva.

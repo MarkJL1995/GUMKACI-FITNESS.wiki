@@ -597,21 +597,23 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
   * meno: 016894258
 
 ### 3.6.3 Popis vybraného kódu aplikácie
-#### 3.6.3.1 Vložiť záznam o poskytnutej službe
 
-#### 3.6.3.2 Aktualizovať členstvo
-##### 3.6.3.2.1 administracia_clena.php
+#### 3.6.3.1 Aktualizovať členstvo
+##### 3.6.3.1.1 administracia_clena.php
 ![administracia_clena php-1](https://user-images.githubusercontent.com/36454856/57193730-d6911a80-6f3e-11e9-98c5-52b0fb341c59.jpg)
 
-##### 3.6.3.2.2 server_administracia_clena.php
+##### 3.6.3.1.2 server_administracia_clena.php
 
-##### 3.6.3.2.3 aktualizacia_clenstva_vyber.php
+##### 3.6.3.1.3 aktualizacia_clenstva_vyber.php
 
-##### 3.6.3.2.4 server_aktualizacia_clenstva_vyber.php
+##### 3.6.3.1.4 server_aktualizacia_clenstva_vyber.php
 
-##### 3.6.3.2.5 aktualizacia_clenstva.php
+##### 3.6.3.1.5 aktualizacia_clenstva.php
 
-##### 3.6.3.2.6 server_aktualizacia_clenstva.php
+##### 3.6.3.1.6 server_aktualizacia_clenstva.php
+
+#### 3.6.3.2 Vložiť záznam o poskytnutej službe
+Validácia členov v menu prebehne rovnako ako pri aktualizovaní členstva.
 
 
 #### 3.6.3.3 Týždenný výkaz poskytovateľa

@@ -593,7 +593,7 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
   * meno: MJalc
   * heslo: rV3yu5
 
-* Poskytovateľ: 
+* Príklad poskytovateľa: 
   * meno: 016894258
 
 ### 3.6.3 Popis vybraného kódu aplikácie

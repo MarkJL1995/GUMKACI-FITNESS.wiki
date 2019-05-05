@@ -58,7 +58,7 @@ _obrázok 2 - login_
 ### 3.5.3 Poskytovateľ
 * _**Úvodná obrazovka poskytovateľa**_ - používateľ prihlásený ako poskytovateľ má v systéme práva na pridávanie poskytnutých služieb, ktoré poskytol členom fitness centra, a na zobrazovanie svojich týždenných výkazov tj. zoznamu služieb, ktoré poskytol jednotlivým členom v uplynulom týždni, a aká suma by mu za ne mala byť vyplatená (obrázok 3).
 
-![03](https://user-images.githubusercontent.com/36454856/57180355-37a9e700-6e88-11e9-89fd-941608406971.JPG)
+![03](https://user-images.githubusercontent.com/36454856/57186331-a7968c80-6edd-11e9-8da1-85d29c46a4de.JPG)
 _obrázok 3 - úvodná obrazovka poskytovateľ_
 
 * _**Vložiť záznam o poskytnutej službe**_ - táto funkcionalita je najdôležitejšou funkcionalitou systému. Poskytovateľovi sa po zvolení možnosti „Vložiť záznam o poskytnutej službe“ zobrazí formulár pre pridanie poskytnutej služby, v ktorom musí vyplniť všetky povinné polia (obrázok 4). Po úspešnom vyplnení potrebných polí je záznam o poskytnutej službe pridaný do databázy poskytnutých služieb, o čom je užívateľ oboznámený.

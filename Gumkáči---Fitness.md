@@ -602,6 +602,8 @@ Webová aplikácia je umiestnená na lokálnom serveri (localhoste).  Pre príst
 #### 3.6.2.3 Týždenný výkaz poskytovateľa
 
 ### 3.6.4 Fragmenty kódu implementujúce základné správanie
+Body 3.6.3.1, 3.6.3.2, 3.6.2.3 taktiež vyjadrujú základné správanie aplikácie.
+
 #### 3.6.4.1 Login
 ##### 3.6.4.1.1 prihlasenie_operator.php
 ![login-1](https://user-images.githubusercontent.com/36454856/57186660-ae280280-6ee3-11e9-9b95-5fdf44342e92.jpg)

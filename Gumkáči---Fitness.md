@@ -436,7 +436,6 @@ Postupy v možnostiach 3.1.1, 3.1.2 a 3.1.3 sú identické s postupmi prihlásen
 
 ### 2.7.2 Komponent diagram
 ![komponent-1](https://user-images.githubusercontent.com/36454856/55674692-38b31d00-58b8-11e9-9fb0-23a41d28435c.jpg)
-
 # 3 Miľník
 
 ## 3.1 Popis architektúry systému
@@ -452,7 +451,7 @@ Funkčné model softvéru sa nachádza vyššie v bode 2.2 a Activity diagramy, 
 ![fyzicky_model_3milnik-fitness](https://user-images.githubusercontent.com/36454856/57182060-5cf42080-6e9b-11e9-8052-ffb5a36ba264.jpg)
 
 ### 3.3.2 Zmena V/V
-Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
+Oproti návrhu obrazoviek sa V/V obrazovky pri implementácii nezmenili, pri formulároch pridania (člena, poskytovateľa, služby) sa pridalo pole pridania čísla/kódu a pri prihlasovaní poskytovateľa sa namiesto dvoch polí (meno a heslo) implementovalo len jedno vstupné pole na zadanie čísla poskytovateľa. Zmenil sa taktiež dizajn, avšak funkcionalita webovej aplikácie zostala rovnaká. 
 
 ## 3.4 Testovacie scenáre
 ### 3.4.1 Testovací scenár - administrácia člena
@@ -497,7 +496,7 @@ _obrázok 2 - login_
 ### 3.5.3 Poskytovateľ
 * _**Úvodná obrazovka poskytovateľa**_ - používateľ prihlásený ako poskytovateľ má v systéme práva na pridávanie poskytnutých služieb, ktoré poskytol členom fitness centra, a na zobrazovanie svojich týždenných výkazov tj. zoznamu služieb, ktoré poskytol jednotlivým členom v uplynulom týždni, a aká suma by mu za ne mala byť vyplatená (obrázok 3).
 
-![03](https://user-images.githubusercontent.com/36454856/57180355-37a9e700-6e88-11e9-89fd-941608406971.JPG)
+![03](https://user-images.githubusercontent.com/36454856/57186331-a7968c80-6edd-11e9-8da1-85d29c46a4de.JPG)
 _obrázok 3 - úvodná obrazovka poskytovateľ_
 
 * _**Vložiť záznam o poskytnutej službe**_ - táto funkcionalita je najdôležitejšou funkcionalitou systému. Poskytovateľovi sa po zvolení možnosti „Vložiť záznam o poskytnutej službe“ zobrazí formulár pre pridanie poskytnutej služby, v ktorom musí vyplniť všetky povinné polia (obrázok 4). Po úspešnom vyplnení potrebných polí je záznam o poskytnutej službe pridaný do databázy poskytnutých služieb, o čom je užívateľ oboznámený.
@@ -551,8 +550,8 @@ _obrázok 14 - aktualizovať členstvo – zobrazenie členov_
 ### 3.5.5 Manažér
 * _**Úvodná obrazovka manažér**_ - ako už bolo spomenuté, manažér má v systéme všetky autorizácie, ktoré má aj operátor. To znamená, že celá príručka pre operátora je vhodná aj pre manažéra. Okrem týchto práv však má prihlásený manažér na svojej úvodnej obrazovke aj iné možnosti a to Zobraziť výkaz poskytovateľa, Zobraziť výkaz člena, a Zobraziť týždenný výkaz platieb (obrázok 15).
 
-![15](https://user-images.githubusercontent.com/36454856/57180955-27950600-6e8e-11e9-9658-04dbc4b704e0.JPG)
-_obrázok 15 - úvodná obrazovka manažér
+![15](https://user-images.githubusercontent.com/36454856/57186263-5508a080-6edc-11e9-968e-901dbb06e9b4.JPG)
+_obrázok 15 - úvodná obrazovka manažér_
 
 * _**Vyžiadať týždenný výkaz poskytovateľa/ člena**_ - manažérovi sa po zvolení možnosti „Vyžiadať týždenný výkaz poskytovateľa“ / „Vyžiadať týždenný výkaz člena“ zobrazí rozbaľovací list, v ktorom sú na výber všetci poskytovatelia/členovia (obrázok 16). Z tohto zoznamu si vyberie konkrétneho poskytovateľa/člena, ktorého výkaz si chce pozrieť, a po potvrdení výberu sa mu zobrazí týždenný výkaz daného poskytovateľa/člena (obrázok 17).
 
@@ -566,3 +565,60 @@ _obrázok 17 - výkaz poskytovateľa/člena_
 
 ![18](https://user-images.githubusercontent.com/36454856/57180958-282d9c80-6e8e-11e9-9ee1-764ed9aa26a9.JPG)
 _obrázok 18 - týždenný výkaz platieb_
+
+## 3.6 Implementácia - tvorba webu
+### 3.6.1 Tvorba webovej aplikácie
+Na vytvorenie webovej aplikácie sa použili nasledujúce jazyky:
+* značkovací jazyk HTML;
+* štýlový jazyk CSS;
+* skriptovací jazyk PHP;
+* dopytovací jazyk SQL;
+* skriptovací jazyk JavaScript.
+
+### 3.6.2 Popis vybraného kódu aplikácie
+
+#### 3.6.2.1 Vložiť záznam o poskytnutej službe
+#### 3.6.2.2 Aktualizovať členstvo
+#### 3.6.2.3 Týždenný výkaz poskytovateľa
+
+### 3.6.3 Fragmenty kódu implementujúce základné správanie
+#### 3.6.3.1 Login
+##### 3.6.3.1.1 prihlasenie_operator.php
+![login-1](https://user-images.githubusercontent.com/36454856/57186660-ae280280-6ee3-11e9-9b95-5fdf44342e92.jpg)
+
+##### 3.6.3.1.2 server_operator.php
+![login-2](https://user-images.githubusercontent.com/36454856/57186661-aec09900-6ee3-11e9-800a-a190c3238ad2.jpg)
+
+#### 3.6.3.2 Výkaz (platieb)
+##### 3.6.3.2.1 tyzdenny_vykaz_platieb.php
+![vykaz-1](https://user-images.githubusercontent.com/36454856/57186703-4cb46380-6ee4-11e9-844a-c11654d7af37.jpg)
+![vykaz-2](https://user-images.githubusercontent.com/36454856/57186704-4cb46380-6ee4-11e9-8a45-09dc403f7dbd.jpg)
+![vykaz-3](https://user-images.githubusercontent.com/36454856/57186702-4cb46380-6ee4-11e9-96bb-53e9685f7783.jpg)
+
+#### 3.6.3.3 Pridanie
+##### 3.6.3.3.1 pridat_clena.php
+![administracia kod-01](https://user-images.githubusercontent.com/36454856/57186811-137cf300-6ee6-11e9-8fb9-246c089f24f3.jpg)
+
+##### 3.6.3.3.2 server_clen.php
+![administracia kod-02](https://user-images.githubusercontent.com/36454856/57186812-14158980-6ee6-11e9-86e8-d7e391339bee.jpg)
+![administracia kod-03](https://user-images.githubusercontent.com/36454856/57186813-14158980-6ee6-11e9-91cd-872ae2cb2c6b.jpg)
+
+#### 3.6.3.4 Výber (úprava)
+##### 3.6.3.4.1 upravit_clena_vyber.php
+![administracia kod-04](https://user-images.githubusercontent.com/36454856/57186815-14158980-6ee6-11e9-90d7-e15c72520954.jpg)
+
+##### 3.6.3.4.2 server_clen_uprava_vyber.php
+![administracia kod-05](https://user-images.githubusercontent.com/36454856/57186816-14158980-6ee6-11e9-9324-e79f1975c34e.jpg)
+
+#### 3.6.3.5 Úprava
+##### 3.6.3.5.1 uprava_clena.php
+![administracia kod-06](https://user-images.githubusercontent.com/36454856/57186817-14158980-6ee6-11e9-8478-df2d2634579e.jpg)
+![administracia kod-07](https://user-images.githubusercontent.com/36454856/57186818-14ae2000-6ee6-11e9-9a85-0e57b0f10455.jpg)
+
+##### 3.6.3.5.2 server_uprava_clen.php
+![administracia kod-08](https://user-images.githubusercontent.com/36454856/57186819-14ae2000-6ee6-11e9-82b0-b58ed7918b50.jpg)
+
+#### 3.6.3.6 Zobrazenie
+##### 3.6.3.5.1 zobraz_clena.php
+![administracia kod-09](https://user-images.githubusercontent.com/36454856/57186820-14ae2000-6ee6-11e9-9adb-ce6899007c54.jpg)
+![administracia kod-10](https://user-images.githubusercontent.com/36454856/57186821-14ae2000-6ee6-11e9-9dcc-7a290d1b440c.jpg)
